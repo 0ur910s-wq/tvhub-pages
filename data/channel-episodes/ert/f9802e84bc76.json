@@ -1,0 +1,38 @@
+{
+  "sourceUrl": "https://live.ertflix.gr/details/ERT_PS054395_E0",
+  "episodeListUrl": "https://live.ertflix.gr/details/ERT_PS054395_E0",
+  "checkedAt": "2026-12-18T11:42:38+00:00",
+  "coverageNote": "6 καταχωρίσεις που επέστρεψε η επίσημη λίστα",
+  "episodes": [
+    {
+      "title": "Ε1 ‧ Ο Θησαυρός της Βαγίας",
+      "url": "https://live.ertflix.gr/details/ERT_135462",
+      "publishedAt": null
+    },
+    {
+      "title": "Ε2 ‧ Ο Θησαυρός της Βαγίας",
+      "url": "https://live.ertflix.gr/details/ERT_135461",
+      "publishedAt": null
+    },
+    {
+      "title": "Ε3 ‧ Ο Θησαυρός της Βαγίας",
+      "url": "https://live.ertflix.gr/details/ERT_135467",
+      "publishedAt": null
+    },
+    {
+      "title": "Ε4 ‧ Ο Θησαυρός της Βαγίας",
+      "url": "https://live.ertflix.gr/details/ERT_135466",
+      "publishedAt": null
+    },
+    {
+      "title": "Ε5 ‧ Ο Θησαυρός της Βαγίας",
+      "url": "https://live.ertflix.gr/details/ERT_135486",
+      "publishedAt": null
+    },
+    {
+      "title": "Ε6 ‧ Ο Θησαυρός της Βαγίας",
+      "url": "https://live.ertflix.gr/details/ERT_135490",
+      "publishedAt": null
+    }
+  ]
+}

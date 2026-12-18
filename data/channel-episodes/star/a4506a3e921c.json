@@ -1,119 +1,9 @@
 {
   "sourceUrl": "https://www.star.gr/tv/psychagogia/masterchef",
   "episodeListUrl": "https://www.star.gr/tv/psychagogia/masterchef",
-  "checkedAt": "2026-11-10T11:34:23+00:00",
+  "checkedAt": "2026-12-18T11:42:38+00:00",
   "coverageNote": "200 καταχωρίσεις που επέστρεψε η επίσημη λίστα",
   "episodes": [
-    {
-      "title": "oi kroketes me tsoritho tou panou tha ginei i agapimeni sou sudagi",
-      "url": "https://www.star.gr/tv/psychagogia/masterchef/oi-kroketes-me-tsoritho-tou-panou-tha-ginei-i-agapimeni-sou-sudagi",
-      "publishedAt": null
-    },
-    {
-      "title": "ceviche i paneukoli kalokairini sudagi tou andrea",
-      "url": "https://www.star.gr/tv/psychagogia/masterchef/ceviche-i-paneukoli-kalokairini-sudagi-tou-andrea",
-      "publishedAt": null
-    },
-    {
-      "title": "brizola me aromatika votana kai saltsa tsimitsouri apla akatamahiti",
-      "url": "https://www.star.gr/tv/psychagogia/masterchef/brizola-me-aromatika-votana-kai-saltsa-tsimitsouri-apla-akatamahiti",
-      "publishedAt": null
-    },
-    {
-      "title": "corn dogs tragana ap exo afrata mesa se auti ti sudagi tha upokupseis",
-      "url": "https://www.star.gr/tv/psychagogia/masterchef/corn-dogs-tragana-ap-exo-afrata-mesa-se-auti-ti-sudagi-tha-upokupseis",
-      "publishedAt": null
-    },
-    {
-      "title": "ftiaxe spitiko guro kotopoulo ston fourno o petros dinei ti sudagi tou",
-      "url": "https://www.star.gr/tv/psychagogia/masterchef/ftiaxe-spitiko-guro-kotopoulo-ston-fourno-o-petros-dinei-ti-sudagi-tou",
-      "publishedAt": null
-    },
-    {
-      "title": "zoumeri hoirini tigania me moustarda kai bura apo ton niko riga",
-      "url": "https://www.star.gr/tv/psychagogia/masterchef/zoumeri-hoirini-tigania-me-moustarda-kai-bura-apo-ton-niko-riga",
-      "publishedAt": null
-    },
-    {
-      "title": "spitikes brousketes me kima gia tin parea sou i menexia ehei tin apoluti sudagi",
-      "url": "https://www.star.gr/tv/psychagogia/masterchef/spitikes-brousketes-me-kima-gia-tin-parea-sou-i-menexia-ehei-tin-apoluti-sudagi",
-      "publishedAt": null
-    },
-    {
-      "title": "almuro snak me liga ulika i sudagi tis konstadinas",
-      "url": "https://www.star.gr/tv/psychagogia/masterchef/almuro-snak-me-liga-ulika-i-sudagi-tis-konstadinas",
-      "publishedAt": null
-    },
-    {
-      "title": "katsikaki stin katsarola me lahanika i sudagi tou sam",
-      "url": "https://www.star.gr/tv/psychagogia/masterchef/katsikaki-stin-katsarola-me-lahanika-i-sudagi-tou-sam",
-      "publishedAt": null
-    },
-    {
-      "title": "karamelomenes pansetes o giorgos ehei to teleio dressing",
-      "url": "https://www.star.gr/tv/psychagogia/masterchef/karamelomenes-pansetes-o-giorgos-ehei-to-teleio-dressing",
-      "publishedAt": null
-    },
-    {
-      "title": "panos telalis",
-      "url": "https://www.star.gr/tv/psychagogia/masterchef/panos-telalis",
-      "publishedAt": null
-    },
-    {
-      "title": "tasos paulidis",
-      "url": "https://www.star.gr/tv/psychagogia/masterchef/tasos-paulidis",
-      "publishedAt": null
-    },
-    {
-      "title": "filip vakos",
-      "url": "https://www.star.gr/tv/psychagogia/masterchef/filip-vakos",
-      "publishedAt": null
-    },
-    {
-      "title": "giorgos dimitriadis",
-      "url": "https://www.star.gr/tv/psychagogia/masterchef/giorgos-dimitriadis",
-      "publishedAt": null
-    },
-    {
-      "title": "hristos mousiaris",
-      "url": "https://www.star.gr/tv/psychagogia/masterchef/hristos-mousiaris",
-      "publishedAt": null
-    },
-    {
-      "title": "konstadinos haloulakos",
-      "url": "https://www.star.gr/tv/psychagogia/masterchef/konstadinos-haloulakos",
-      "publishedAt": null
-    },
-    {
-      "title": "menexia mauropoulou",
-      "url": "https://www.star.gr/tv/psychagogia/masterchef/menexia-mauropoulou",
-      "publishedAt": null
-    },
-    {
-      "title": "giorgos passadakis",
-      "url": "https://www.star.gr/tv/psychagogia/masterchef/giorgos-passadakis",
-      "publishedAt": null
-    },
-    {
-      "title": "ioanna kodopoulou",
-      "url": "https://www.star.gr/tv/psychagogia/masterchef/ioanna-kodopoulou",
-      "publishedAt": null
-    },
-    {
-      "title": "giannis anufadakis",
-      "url": "https://www.star.gr/tv/psychagogia/masterchef/giannis-anufadakis",
-      "publishedAt": null
-    },
-    {
-      "title": "foteinoula disnitsa",
-      "url": "https://www.star.gr/tv/psychagogia/masterchef/foteinoula-disnitsa",
-      "publishedAt": null
-    },
-    {
-      "title": "giorgos kourmoulakis",
-      "url": "https://www.star.gr/tv/psychagogia/masterchef/giorgos-kourmoulakis",
-      "publishedAt": null
-    },
     {
       "title": "apokleistiko apospasma apo tin premiera",
       "url": "https://www.star.gr/tv/psychagogia/masterchef/apokleistiko-apospasma-apo-tin-premiera",
@@ -130,63 +20,128 @@
       "publishedAt": null
     },
     {
-      "title": "masterchef 2026 prasini evdomada test dimiourgikotitas horis ilektrikes suskeues",
-      "url": "https://www.star.gr/tv/psychagogia/masterchef/masterchef-2026-prasini-evdomada-test-dimiourgikotitas-horis-ilektrikes-suskeues",
+      "title": "masterchef 2026 giorgos kai hristos apohairetisan ton diagonismo",
+      "url": "https://www.star.gr/tv/psychagogia/masterchef/masterchef-2026-giorgos-kai-hristos-apohairetisan-ton-diagonismo",
       "publishedAt": null
     },
     {
-      "title": "masterchef 2026 test dimiourgikotitas poia ulika kruvoun oi kabanes",
-      "url": "https://www.star.gr/tv/psychagogia/masterchef/masterchef-2026-test-dimiourgikotitas-poia-ulika-kruvoun-oi-kabanes",
+      "title": "masterchef 2026 giorgos i filip poios apohorise apo ton diagonismo",
+      "url": "https://www.star.gr/tv/psychagogia/masterchef/masterchef-2026-giorgos-i-filip-poios-apohorise-apo-ton-diagonismo",
       "publishedAt": null
     },
     {
-      "title": "masterchef 2026 ti perilamvanei to simerino idiaitero test dimiourgikotitas",
-      "url": "https://www.star.gr/tv/psychagogia/masterchef/masterchef-2026-ti-perilamvanei-to-simerino-idiaitero-test-dimiourgikotitas",
+      "title": "masterchef 2026 suginisi sto plato meta to telos tis miteras ton mahon",
+      "url": "https://www.star.gr/tv/psychagogia/masterchef/masterchef-2026-suginisi-sto-plato-meta-to-telos-tis-miteras-ton-mahon",
       "publishedAt": null
     },
     {
-      "title": "masterchef 2026 evdomada thalassas poio einai to zitoumeno tou test dimiourgikotitas",
-      "url": "https://www.star.gr/tv/psychagogia/masterchef/masterchef-2026-evdomada-thalassas-poio-einai-to-zitoumeno-tou-test-dimiourgikotitas",
+      "title": "masterchef 2026 poios apohorise ligo prin ti mitera ton mahon",
+      "url": "https://www.star.gr/tv/psychagogia/masterchef/masterchef-2026-poios-apohorise-ligo-prin-ti-mitera-ton-mahon",
       "publishedAt": null
     },
     {
-      "title": "masterchef 2026 ti perilamvanei to test dimiourgikotitas tis glukias evdomadas",
-      "url": "https://www.star.gr/tv/psychagogia/masterchef/masterchef-2026-ti-perilamvanei-to-test-dimiourgikotitas-tis-glukias-evdomadas",
+      "title": "masterchef 2026 apohorisi sok sto simerino epeisodio",
+      "url": "https://www.star.gr/tv/psychagogia/masterchef/masterchef-2026-apohorisi-sok-sto-simerino-epeisodio",
       "publishedAt": null
     },
     {
-      "title": "masterchef 2026 to simerino test dimiourgikotitas kai i stratigiki tou hari",
-      "url": "https://www.star.gr/tv/psychagogia/masterchef/masterchef-2026-to-simerino-test-dimiourgikotitas-kai-i-stratigiki-tou-hari",
+      "title": "masterchef 2026 poios eihe ti hamiloteri vathmologia kai apohorise apo ton diagonismo",
+      "url": "https://www.star.gr/tv/psychagogia/masterchef/masterchef-2026-poios-eihe-ti-hamiloteri-vathmologia-kai-apohorise-apo-ton-diagonismo",
       "publishedAt": null
     },
     {
-      "title": "masterchef 2026 vegan test dimiourgikotitas me xehoristi kalesmeni",
-      "url": "https://www.star.gr/tv/psychagogia/masterchef/masterchef-2026-vegan-test-dimiourgikotitas-me-xehoristi-kalesmeni",
+      "title": "masterchef 2026 poios eihe ti heiroteri prospatheia kai apohorise apo ton diagonismo 30 4",
+      "url": "https://www.star.gr/tv/psychagogia/masterchef/masterchef-2026-poios-eihe-ti-heiroteri-prospatheia-kai-apohorise-apo-ton-diagonismo-30-4",
       "publishedAt": null
     },
     {
-      "title": "masterchef 2026 test dimiourgikotitas poios kaleitai na sunduasei karavides me sokolata",
-      "url": "https://www.star.gr/tv/psychagogia/masterchef/masterchef-2026-test-dimiourgikotitas-poios-kaleitai-na-sunduasei-karavides-me-sokolata",
+      "title": "masterchef 2026 varu to klima meta ti simerini apohorisi",
+      "url": "https://www.star.gr/tv/psychagogia/masterchef/masterchef-2026-varu-to-klima-meta-ti-simerini-apohorisi",
       "publishedAt": null
     },
     {
-      "title": "masterchef 2026 test dimiourgikotitas duskoli dokimasia gia tin kokkini brigada",
-      "url": "https://www.star.gr/tv/psychagogia/masterchef/masterchef-2026-test-dimiourgikotitas-duskoli-dokimasia-gia-tin-kokkini-brigada",
+      "title": "masterchef 2026 dakrua kai mia aprosmeni protasi sti simerini apohorisi",
+      "url": "https://www.star.gr/tv/psychagogia/masterchef/masterchef-2026-dakrua-kai-mia-aprosmeni-protasi-sti-simerini-apohorisi",
       "publishedAt": null
     },
     {
-      "title": "masterchef 2026 to idiaitero test dimiourgikotitas tis ble brigadas",
-      "url": "https://www.star.gr/tv/psychagogia/masterchef/masterchef-2026-to-idiaitero-test-dimiourgikotitas-tis-ble-brigadas",
+      "title": "masterchef 2026 sok ston diagonismo apohorise ena apo ta megala favori",
+      "url": "https://www.star.gr/tv/psychagogia/masterchef/masterchef-2026-sok-ston-diagonismo-apohorise-ena-apo-ta-megala-favori",
       "publishedAt": null
     },
     {
-      "title": "masterchef 2026 me test dimiourgikotitas xekina i evdomada gia tin kokkini brigada",
-      "url": "https://www.star.gr/tv/psychagogia/masterchef/masterchef-2026-me-test-dimiourgikotitas-xekina-i-evdomada-gia-tin-kokkini-brigada",
+      "title": "masterchef 2026 evdomada thriler suginisi sto plato meta ti simerini apohorisi",
+      "url": "https://www.star.gr/tv/psychagogia/masterchef/masterchef-2026-evdomada-thriler-suginisi-sto-plato-meta-ti-simerini-apohorisi",
       "publishedAt": null
     },
     {
-      "title": "masterchef 2026 ti periehei to simerino test dimiourgikotitas",
-      "url": "https://www.star.gr/tv/psychagogia/masterchef/masterchef-2026-ti-periehei-to-simerino-test-dimiourgikotitas",
+      "title": "masterchef 2026 giorgos i giannis poios apohorise apo ton diagonismo",
+      "url": "https://www.star.gr/tv/psychagogia/masterchef/masterchef-2026-giorgos-i-giannis-poios-apohorise-apo-ton-diagonismo",
+      "publishedAt": null
+    },
+    {
+      "title": "2562026 o megalos telikos masterchef",
+      "url": "https://www.star.gr/tv/psychagogia/masterchef/2562026-o-megalos-telikos-masterchef",
+      "publishedAt": null
+    },
+    {
+      "title": "2462026 masterchef epeisodio 86",
+      "url": "https://www.star.gr/tv/psychagogia/masterchef/2462026-masterchef-epeisodio-86",
+      "publishedAt": null
+    },
+    {
+      "title": "2362026 masterchef epeisodio 85",
+      "url": "https://www.star.gr/tv/psychagogia/masterchef/2362026-masterchef-epeisodio-85",
+      "publishedAt": null
+    },
+    {
+      "title": "2262026 masterchef epeisodio 84",
+      "url": "https://www.star.gr/tv/psychagogia/masterchef/2262026-masterchef-epeisodio-84",
+      "publishedAt": null
+    },
+    {
+      "title": "1862026 masterchef epeisodio 83",
+      "url": "https://www.star.gr/tv/psychagogia/masterchef/1862026-masterchef-epeisodio-83",
+      "publishedAt": null
+    },
+    {
+      "title": "1762026 masterchef epeisodio 82",
+      "url": "https://www.star.gr/tv/psychagogia/masterchef/1762026-masterchef-epeisodio-82",
+      "publishedAt": null
+    },
+    {
+      "title": "1662026 masterchef epeisodio 81",
+      "url": "https://www.star.gr/tv/psychagogia/masterchef/1662026-masterchef-epeisodio-81",
+      "publishedAt": null
+    },
+    {
+      "title": "1562026 masterchef epeisodio 80",
+      "url": "https://www.star.gr/tv/psychagogia/masterchef/1562026-masterchef-epeisodio-80",
+      "publishedAt": null
+    },
+    {
+      "title": "1162026 masterchef epeisodio 79",
+      "url": "https://www.star.gr/tv/psychagogia/masterchef/1162026-masterchef-epeisodio-79",
+      "publishedAt": null
+    },
+    {
+      "title": "1062026 masterchef epeisodio 78",
+      "url": "https://www.star.gr/tv/psychagogia/masterchef/1062026-masterchef-epeisodio-78",
+      "publishedAt": null
+    },
+    {
+      "title": "962026 masterchef epeisodio 77",
+      "url": "https://www.star.gr/tv/psychagogia/masterchef/962026-masterchef-epeisodio-77",
+      "publishedAt": null
+    },
+    {
+      "title": "862026 masterchef epeisodio 76",
+      "url": "https://www.star.gr/tv/psychagogia/masterchef/862026-masterchef-epeisodio-76",
+      "publishedAt": null
+    },
+    {
+      "title": "masterchef 2027 dilose summetohi",
+      "url": "https://www.star.gr/tv/psychagogia/masterchef/masterchef-2027-dilose-summetohi",
       "publishedAt": null
     },
     {
@@ -250,212 +205,63 @@
       "publishedAt": null
     },
     {
-      "title": "2562026 o megalos telikos masterchef",
-      "url": "https://www.star.gr/tv/psychagogia/masterchef/2562026-o-megalos-telikos-masterchef",
-      "publishedAt": null,
-      "dateLabel": "Ημερομηνία στο επίσημο listing",
-      "dateText": "25/6/2026"
-    },
-    {
-      "title": "2462026 masterchef epeisodio 86",
-      "url": "https://www.star.gr/tv/psychagogia/masterchef/2462026-masterchef-epeisodio-86",
-      "publishedAt": null,
-      "dateLabel": "Ημερομηνία στο επίσημο listing",
-      "dateText": "24/6/2026"
-    },
-    {
-      "title": "2362026 masterchef epeisodio 85",
-      "url": "https://www.star.gr/tv/psychagogia/masterchef/2362026-masterchef-epeisodio-85",
-      "publishedAt": null,
-      "dateLabel": "Ημερομηνία στο επίσημο listing",
-      "dateText": "23/6/2026"
-    },
-    {
-      "title": "2262026 masterchef epeisodio 84",
-      "url": "https://www.star.gr/tv/psychagogia/masterchef/2262026-masterchef-epeisodio-84",
-      "publishedAt": null,
-      "dateLabel": "Ημερομηνία στο επίσημο listing",
-      "dateText": "22/6/2026"
-    },
-    {
-      "title": "1862026 masterchef epeisodio 83",
-      "url": "https://www.star.gr/tv/psychagogia/masterchef/1862026-masterchef-epeisodio-83",
-      "publishedAt": null,
-      "dateLabel": "Ημερομηνία στο επίσημο listing",
-      "dateText": "18/6/2026"
-    },
-    {
-      "title": "1762026 masterchef epeisodio 82",
-      "url": "https://www.star.gr/tv/psychagogia/masterchef/1762026-masterchef-epeisodio-82",
-      "publishedAt": null,
-      "dateLabel": "Ημερομηνία στο επίσημο listing",
-      "dateText": "17/6/2026"
-    },
-    {
-      "title": "1662026 masterchef epeisodio 81",
-      "url": "https://www.star.gr/tv/psychagogia/masterchef/1662026-masterchef-epeisodio-81",
-      "publishedAt": null,
-      "dateLabel": "Ημερομηνία στο επίσημο listing",
-      "dateText": "16/6/2026"
-    },
-    {
-      "title": "1562026 masterchef epeisodio 80",
-      "url": "https://www.star.gr/tv/psychagogia/masterchef/1562026-masterchef-epeisodio-80",
-      "publishedAt": null,
-      "dateLabel": "Ημερομηνία στο επίσημο listing",
-      "dateText": "15/6/2026"
-    },
-    {
-      "title": "1162026 masterchef epeisodio 79",
-      "url": "https://www.star.gr/tv/psychagogia/masterchef/1162026-masterchef-epeisodio-79",
-      "publishedAt": null,
-      "dateLabel": "Ημερομηνία στο επίσημο listing",
-      "dateText": "11/6/2026"
-    },
-    {
-      "title": "1062026 masterchef epeisodio 78",
-      "url": "https://www.star.gr/tv/psychagogia/masterchef/1062026-masterchef-epeisodio-78",
-      "publishedAt": null,
-      "dateLabel": "Ημερομηνία στο επίσημο listing",
-      "dateText": "10/6/2026"
-    },
-    {
-      "title": "962026 masterchef epeisodio 77",
-      "url": "https://www.star.gr/tv/psychagogia/masterchef/962026-masterchef-epeisodio-77",
-      "publishedAt": null,
-      "dateLabel": "Ημερομηνία στο επίσημο listing",
-      "dateText": "9/6/2026"
-    },
-    {
-      "title": "862026 masterchef epeisodio 76",
-      "url": "https://www.star.gr/tv/psychagogia/masterchef/862026-masterchef-epeisodio-76",
-      "publishedAt": null,
-      "dateLabel": "Ημερομηνία στο επίσημο listing",
-      "dateText": "8/6/2026"
-    },
-    {
-      "title": "masterchef 2027 dilose summetohi",
-      "url": "https://www.star.gr/tv/psychagogia/masterchef/masterchef-2027-dilose-summetohi",
+      "title": "masterchef 2026 prasini evdomada test dimiourgikotitas horis ilektrikes suskeues",
+      "url": "https://www.star.gr/tv/psychagogia/masterchef/masterchef-2026-prasini-evdomada-test-dimiourgikotitas-horis-ilektrikes-suskeues",
       "publishedAt": null
     },
     {
-      "title": "masterchef 2026 auta einai ta duo piata adigrafis tou paco morales gia ton megalo teliko",
-      "url": "https://www.star.gr/tv/psychagogia/masterchef/masterchef-2026-auta-einai-ta-duo-piata-adigrafis-tou-paco-morales-gia-ton-megalo-teliko",
+      "title": "masterchef 2026 test dimiourgikotitas poia ulika kruvoun oi kabanes",
+      "url": "https://www.star.gr/tv/psychagogia/masterchef/masterchef-2026-test-dimiourgikotitas-poia-ulika-kruvoun-oi-kabanes",
       "publishedAt": null
     },
     {
-      "title": "masterchef 2026 ta duo piata adigrafis pou etoimasan oi javier sergio torres gia tous finalist",
-      "url": "https://www.star.gr/tv/psychagogia/masterchef/masterchef-2026-ta-duo-piata-adigrafis-pou-etoimasan-oi-javier-sergio-torres-gia-tous-finalist",
+      "title": "masterchef 2026 ti perilamvanei to simerino idiaitero test dimiourgikotitas",
+      "url": "https://www.star.gr/tv/psychagogia/masterchef/masterchef-2026-ti-perilamvanei-to-simerino-idiaitero-test-dimiourgikotitas",
       "publishedAt": null
     },
     {
-      "title": "masterchef 2026 auto einai to piato pou odigei ston teliko tou diagonismou",
-      "url": "https://www.star.gr/tv/psychagogia/masterchef/masterchef-2026-auto-einai-to-piato-pou-odigei-ston-teliko-tou-diagonismou",
+      "title": "masterchef 2026 evdomada thalassas poio einai to zitoumeno tou test dimiourgikotitas",
+      "url": "https://www.star.gr/tv/psychagogia/masterchef/masterchef-2026-evdomada-thalassas-poio-einai-to-zitoumeno-tou-test-dimiourgikotitas",
       "publishedAt": null
     },
     {
-      "title": "masterchef 2026 taxidi apo ton taugeto sti mani nikos billis",
-      "url": "https://www.star.gr/tv/psychagogia/masterchef/masterchef-2026-taxidi-apo-ton-taugeto-sti-mani-nikos-billis",
+      "title": "masterchef 2026 ti perilamvanei to test dimiourgikotitas tis glukias evdomadas",
+      "url": "https://www.star.gr/tv/psychagogia/masterchef/masterchef-2026-ti-perilamvanei-to-test-dimiourgikotitas-tis-glukias-evdomadas",
       "publishedAt": null
     },
     {
-      "title": "masterchef 2026 to piato adigrafis tou grigori kiki tha krinei ton megalo nikiti",
-      "url": "https://www.star.gr/tv/psychagogia/masterchef/masterchef-2026-to-piato-adigrafis-tou-grigori-kiki-tha-krinei-ton-megalo-nikiti",
+      "title": "masterchef 2026 to simerino test dimiourgikotitas kai i stratigiki tou hari",
+      "url": "https://www.star.gr/tv/psychagogia/masterchef/masterchef-2026-to-simerino-test-dimiourgikotitas-kai-i-stratigiki-tou-hari",
       "publishedAt": null
     },
     {
-      "title": "masterchef 2026 ti kruvoun oi treis kabanes pou efere o sef dimitris tasoulis",
-      "url": "https://www.star.gr/tv/psychagogia/masterchef/masterchef-2026-ti-kruvoun-oi-treis-kabanes-pou-efere-o-sef-dimitris-tasoulis",
+      "title": "masterchef 2026 vegan test dimiourgikotitas me xehoristi kalesmeni",
+      "url": "https://www.star.gr/tv/psychagogia/masterchef/masterchef-2026-vegan-test-dimiourgikotitas-me-xehoristi-kalesmeni",
       "publishedAt": null
     },
     {
-      "title": "masterchef 2026 dashi tomatas me kopanisti kalumnou kouloura kai mudia pose mihalis marthas",
-      "url": "https://www.star.gr/tv/psychagogia/masterchef/masterchef-2026-dashi-tomatas-me-kopanisti-kalumnou-kouloura-kai-mudia-pose-mihalis-marthas",
+      "title": "masterchef 2026 test dimiourgikotitas poios kaleitai na sunduasei karavides me sokolata",
+      "url": "https://www.star.gr/tv/psychagogia/masterchef/masterchef-2026-test-dimiourgikotitas-poios-kaleitai-na-sunduasei-karavides-me-sokolata",
       "publishedAt": null
     },
     {
-      "title": "masterchef 2026 tsipoura xiras orimansis 10 imeron me karota tamarintho nikos apostolakis",
-      "url": "https://www.star.gr/tv/psychagogia/masterchef/masterchef-2026-tsipoura-xiras-orimansis-10-imeron-me-karota-tamarintho-nikos-apostolakis",
+      "title": "masterchef 2026 test dimiourgikotitas duskoli dokimasia gia tin kokkini brigada",
+      "url": "https://www.star.gr/tv/psychagogia/masterchef/masterchef-2026-test-dimiourgikotitas-duskoli-dokimasia-gia-tin-kokkini-brigada",
       "publishedAt": null
     },
     {
-      "title": "masterchef 2026 ravani passion dimitris hronopoulos",
-      "url": "https://www.star.gr/tv/psychagogia/masterchef/masterchef-2026-ravani-passion-dimitris-hronopoulos",
+      "title": "masterchef 2026 to idiaitero test dimiourgikotitas tis ble brigadas",
+      "url": "https://www.star.gr/tv/psychagogia/masterchef/masterchef-2026-to-idiaitero-test-dimiourgikotitas-tis-ble-brigadas",
       "publishedAt": null
     },
     {
-      "title": "masterchef 2026 tsipoura me praso selino kai ahladi hristos sidiropoulos",
-      "url": "https://www.star.gr/tv/psychagogia/masterchef/masterchef-2026-tsipoura-me-praso-selino-kai-ahladi-hristos-sidiropoulos",
+      "title": "masterchef 2026 me test dimiourgikotitas xekina i evdomada gia tin kokkini brigada",
+      "url": "https://www.star.gr/tv/psychagogia/masterchef/masterchef-2026-me-test-dimiourgikotitas-xekina-i-evdomada-gia-tin-kokkini-brigada",
       "publishedAt": null
     },
     {
-      "title": "masterchef 2026 deep in the hay egg aggeliki harami",
-      "url": "https://www.star.gr/tv/psychagogia/masterchef/masterchef-2026-deep-in-the-hay-egg-aggeliki-harami",
-      "publishedAt": null
-    },
-    {
-      "title": "masterchef 2026 dokimasia adigrafis trilogia bakaliarou hronis damalas",
-      "url": "https://www.star.gr/tv/psychagogia/masterchef/masterchef-2026-dokimasia-adigrafis-trilogia-bakaliarou-hronis-damalas",
-      "publishedAt": null
-    },
-    {
-      "title": "mihalis kehagioglou",
-      "url": "https://www.star.gr/tv/psychagogia/masterchef/mihalis-kehagioglou",
-      "publishedAt": null
-    },
-    {
-      "title": "petros eleutheriadis",
-      "url": "https://www.star.gr/tv/psychagogia/masterchef/petros-eleutheriadis",
-      "publishedAt": null
-    },
-    {
-      "title": "wasan alhashimi",
-      "url": "https://www.star.gr/tv/psychagogia/masterchef/wasan-alhashimi",
-      "publishedAt": null
-    },
-    {
-      "title": "andreas kaladranis",
-      "url": "https://www.star.gr/tv/psychagogia/masterchef/andreas-kaladranis",
-      "publishedAt": null
-    },
-    {
-      "title": "nikos rigas",
-      "url": "https://www.star.gr/tv/psychagogia/masterchef/nikos-rigas",
-      "publishedAt": null
-    },
-    {
-      "title": "giorgos ahladiotis",
-      "url": "https://www.star.gr/tv/psychagogia/masterchef/giorgos-ahladiotis",
-      "publishedAt": null
-    },
-    {
-      "title": "panagiotis kalimeris",
-      "url": "https://www.star.gr/tv/psychagogia/masterchef/panagiotis-kalimeris",
-      "publishedAt": null
-    },
-    {
-      "title": "vasilis alexopoulos",
-      "url": "https://www.star.gr/tv/psychagogia/masterchef/vasilis-alexopoulos",
-      "publishedAt": null
-    },
-    {
-      "title": "konstadina mastrou",
-      "url": "https://www.star.gr/tv/psychagogia/masterchef/konstadina-mastrou",
-      "publishedAt": null
-    },
-    {
-      "title": "aris kasnetsi",
-      "url": "https://www.star.gr/tv/psychagogia/masterchef/aris-kasnetsi",
-      "publishedAt": null
-    },
-    {
-      "title": "marios bigalis",
-      "url": "https://www.star.gr/tv/psychagogia/masterchef/marios-bigalis",
-      "publishedAt": null
-    },
-    {
-      "title": "aggelos roumeliotis",
-      "url": "https://www.star.gr/tv/psychagogia/masterchef/aggelos-roumeliotis",
+      "title": "masterchef 2026 ti periehei to simerino test dimiourgikotitas",
+      "url": "https://www.star.gr/tv/psychagogia/masterchef/masterchef-2026-ti-periehei-to-simerino-test-dimiourgikotitas",
       "publishedAt": null
     },
     {
@@ -740,66 +546,6 @@
       "publishedAt": null
     },
     {
-      "title": "MasterChef 2026 | Γιώργος και Χρήστος αποχαιρέτησαν τον διαγωνισμό! MasterChef 2026 | Γιώργος και Χρήστος αποχαιρέτησαν τον διαγωνισμό! Δευτέρα - Πέμπτη, στις 21:00",
-      "url": "https://www.star.gr/tv/psychagogia/masterchef/masterchef-2026-giorgos-kai-hristos-apohairetisan-ton-diagonismo",
-      "publishedAt": null
-    },
-    {
-      "title": "MasterChef 2026 | Γιώργος ή Φίλιπ; Ποιος αποχώρησε από τον διαγωνισμό; MasterChef 2026 | Γιώργος ή Φίλιπ; Ποιος αποχώρησε από τον διαγωνισμό; Δευτέρα - Πέμπτη, στις 21:00",
-      "url": "https://www.star.gr/tv/psychagogia/masterchef/masterchef-2026-giorgos-i-filip-poios-apohorise-apo-ton-diagonismo",
-      "publishedAt": null
-    },
-    {
-      "title": "MasterChef 2026 | Συγκίνηση στο πλατό μετά το τέλος της «Μητέρας των Μαχών» MasterChef 2026 | Συγκίνηση στο πλατό μετά το τέλος της «Μητέρας των Μαχών» Δευτέρα - Πέμπτη, στις 21:00",
-      "url": "https://www.star.gr/tv/psychagogia/masterchef/masterchef-2026-suginisi-sto-plato-meta-to-telos-tis-miteras-ton-mahon",
-      "publishedAt": null
-    },
-    {
-      "title": "MasterChef 2026 | Ποιος αποχώρησε λίγο πριν τη «Μητέρα των Μαχών»; MasterChef 2026 | Ποιος αποχώρησε λίγο πριν τη «Μητέρα των Μαχών»; Δευτέρα - Πέμπτη, στις 21:00",
-      "url": "https://www.star.gr/tv/psychagogia/masterchef/masterchef-2026-poios-apohorise-ligo-prin-ti-mitera-ton-mahon",
-      "publishedAt": null
-    },
-    {
-      "title": "MasterChef 2026 | Αποχώρηση-σοκ στο σημερινό επεισόδιο! MasterChef 2026 | Αποχώρηση-σοκ στο σημερινό επεισόδιο! Δευτέρα - Πέμπτη, στις 21:00",
-      "url": "https://www.star.gr/tv/psychagogia/masterchef/masterchef-2026-apohorisi-sok-sto-simerino-epeisodio",
-      "publishedAt": null
-    },
-    {
-      "title": "MasterChef 2026 | Ποιος είχε τη χαμηλότερη βαθμολογία και αποχώρησε από τον διαγωνισμό; MasterChef 2026 | Ποιος είχε τη χαμηλότερη βαθμολογία και αποχώρησε από τον διαγωνισμό; Δευτέρα - Πέμπτη, στις 21:00",
-      "url": "https://www.star.gr/tv/psychagogia/masterchef/masterchef-2026-poios-eihe-ti-hamiloteri-vathmologia-kai-apohorise-apo-ton-diagonismo",
-      "publishedAt": null
-    },
-    {
-      "title": "MasterChef 2026 | Ποιος είχε τη χειρότερη προσπάθεια και αποχώρησε από τον διαγωνισμό; MasterChef 2026 | Ποιος είχε τη χειρότερη προσπάθεια και αποχώρησε από τον διαγωνισμό; Δευτέρα - Πέμπτη, στις 21:00",
-      "url": "https://www.star.gr/tv/psychagogia/masterchef/masterchef-2026-poios-eihe-ti-heiroteri-prospatheia-kai-apohorise-apo-ton-diagonismo-30-4",
-      "publishedAt": null
-    },
-    {
-      "title": "MasterChef 2026 | Βαρύ το κλίμα μετά τη σημερινή αποχώρηση! MasterChef 2026 | Βαρύ το κλίμα μετά τη σημερινή αποχώρηση! Δευτέρα - Πέμπτη, στις 21:00",
-      "url": "https://www.star.gr/tv/psychagogia/masterchef/masterchef-2026-varu-to-klima-meta-ti-simerini-apohorisi",
-      "publishedAt": null
-    },
-    {
-      "title": "MasterChef 2026 | Δάκρυα και μια απρόσμενη πρόταση στη σημερινή αποχώρηση! MasterChef 2026 | Δάκρυα και μια απρόσμενη πρόταση στη σημερινή αποχώρηση! Δευτέρα - Πέμπτη, στις 21:00",
-      "url": "https://www.star.gr/tv/psychagogia/masterchef/masterchef-2026-dakrua-kai-mia-aprosmeni-protasi-sti-simerini-apohorisi",
-      "publishedAt": null
-    },
-    {
-      "title": "MasterChef 2026 | Σοκ στον διαγωνισμό! Αποχώρησε ένα από τα μεγάλα φαβορί! MasterChef 2026 | Σοκ στον διαγωνισμό! Αποχώρησε ένα από τα μεγάλα φαβορί! Δευτέρα - Πέμπτη, στις 21:00",
-      "url": "https://www.star.gr/tv/psychagogia/masterchef/masterchef-2026-sok-ston-diagonismo-apohorise-ena-apo-ta-megala-favori",
-      "publishedAt": null
-    },
-    {
-      "title": "MasterChef 2026 | Εβδομάδα Θρίλερ: Συγκίνηση στο πλατό μετά τη σημερινή αποχώρηση! MasterChef 2026 | Εβδομάδα Θρίλερ: Συγκίνηση στο πλατό μετά τη σημερινή αποχώρηση! Δευτέρα - Πέμπτη, στις 21:00",
-      "url": "https://www.star.gr/tv/psychagogia/masterchef/masterchef-2026-evdomada-thriler-suginisi-sto-plato-meta-ti-simerini-apohorisi",
-      "publishedAt": null
-    },
-    {
-      "title": "MasterChef 2026 | Γιώργος ή Γιάννης; Ποιος αποχώρησε από τον διαγωνισμό; MasterChef 2026 | Γιώργος ή Γιάννης; Ποιος αποχώρησε από τον διαγωνισμό; Δευτέρα - Πέμπτη, στις 21:00",
-      "url": "https://www.star.gr/tv/psychagogia/masterchef/masterchef-2026-giorgos-i-giannis-poios-apohorise-apo-ton-diagonismo",
-      "publishedAt": null
-    },
-    {
       "title": "MasterChef 2026 | Γιώργος ή Μενεξιά; Ποιος αποχώρησε από τον διαγωνισμό; MasterChef 2026 | Γιώργος ή Μενεξιά; Ποιος αποχώρησε από τον διαγωνισμό; Δευτέρα - Πέμπτη, στις 21:00",
       "url": "https://www.star.gr/tv/psychagogia/masterchef/masterchef-2026-giorgos-i-menexia-poios-apohorise-apo-ton-diagonismo",
       "publishedAt": null
@@ -865,6 +611,56 @@
       "publishedAt": null
     },
     {
+      "title": "Οι κροκέτες με τσορίθο του Πάνου θα γίνει η αγαπημένη σου συνταγή! Οι κροκέτες με τσορίθο του Πάνου θα γίνει η αγαπημένη σου συνταγή! Λαχταριστές, crispy και έτοιμες σε λίγα λεπτά",
+      "url": "https://www.star.gr/tv/psychagogia/masterchef/oi-kroketes-me-tsoritho-tou-panou-tha-ginei-i-agapimeni-sou-sudagi",
+      "publishedAt": null
+    },
+    {
+      "title": "Ceviche: Η πανεύκολη καλοκαιρινή συνταγή του Ανδρέα! Ceviche: Η πανεύκολη καλοκαιρινή συνταγή του Ανδρέα! O μάγειρας μοιράστηκε την αγαπημένη του καλοκαιρινή συνταγή για ψάρι",
+      "url": "https://www.star.gr/tv/psychagogia/masterchef/ceviche-i-paneukoli-kalokairini-sudagi-tou-andrea",
+      "publishedAt": null
+    },
+    {
+      "title": "Μπριζόλα με αρωματικά βότανα και σάλτσα τσιμιτσούρι - Απλά ακαταμάχητη Μπριζόλα με αρωματικά βότανα και σάλτσα τσιμιτσούρι - Απλά ακαταμάχητη Με την υπογραφή του Χρήστου Μουσιάρη",
+      "url": "https://www.star.gr/tv/psychagogia/masterchef/brizola-me-aromatika-votana-kai-saltsa-tsimitsouri-apla-akatamahiti",
+      "publishedAt": null
+    },
+    {
+      "title": "Corn Dogs: Τραγανά απ’ έξω, αφράτα μέσα - Σε αυτή τη συνταγή θα υποκύψεις! Corn Dogs: Τραγανά απ’ έξω, αφράτα μέσα - Σε αυτή τη συνταγή θα υποκύψεις! Η διαφορά της μαρίζ με το σύρμα χειρός για να βγει τέλειος ο χυλός",
+      "url": "https://www.star.gr/tv/psychagogia/masterchef/corn-dogs-tragana-ap-exo-afrata-mesa-se-auti-ti-sudagi-tha-upokupseis",
+      "publishedAt": null
+    },
+    {
+      "title": "Φτιάξε σπιτικό γύρο κοτόπουλο στον φούρνο - Ο Πέτρος δίνει τη συνταγή του! Φτιάξε σπιτικό γύρο κοτόπουλο στον φούρνο - Ο Πέτρος δίνει τη συνταγή του! Το κόλπο για να είναι ζουμερός και νόστιμος",
+      "url": "https://www.star.gr/tv/psychagogia/masterchef/ftiaxe-spitiko-guro-kotopoulo-ston-fourno-o-petros-dinei-ti-sudagi-tou",
+      "publishedAt": null
+    },
+    {
+      "title": "Ζουμερή χοιρινή τηγανιά με μουστάρδα και μπύρα από τον Νίκο Ρήγα! Ζουμερή χοιρινή τηγανιά με μουστάρδα και μπύρα από τον Νίκο Ρήγα! Η μπύρα «βγάζει» τα αρώματά της και δίνει extra γεύση στο χοιρινό",
+      "url": "https://www.star.gr/tv/psychagogia/masterchef/zoumeri-hoirini-tigania-me-moustarda-kai-bura-apo-ton-niko-riga",
+      "publishedAt": null
+    },
+    {
+      "title": "Σπιτικές μπρουσκέτες με κιμά για την παρέα σου - Η Μενεξιά έχει την απόλυτη συνταγή! Σπιτικές μπρουσκέτες με κιμά για την παρέα σου - Η Μενεξιά έχει την απόλυτη συνταγή! Πώς να φτιάξεις πίκλες με λαχανικά που έχεις στο ψυγείο σου",
+      "url": "https://www.star.gr/tv/psychagogia/masterchef/spitikes-brousketes-me-kima-gia-tin-parea-sou-i-menexia-ehei-tin-apoluti-sudagi",
+      "publishedAt": null
+    },
+    {
+      "title": "Αλμυρό σνακ με λίγα υλικά - Η συνταγή της Κωνσταντίνας! Αλμυρό σνακ με λίγα υλικά - Η συνταγή της Κωνσταντίνας! Crispy, νόστιμο και έτοιμο σε 5'",
+      "url": "https://www.star.gr/tv/psychagogia/masterchef/almuro-snak-me-liga-ulika-i-sudagi-tis-konstadinas",
+      "publishedAt": null
+    },
+    {
+      "title": "Κατσικάκι στην κατσαρόλα με λαχανικά - Η συνταγή του Σαμ! Κατσικάκι στην κατσαρόλα με λαχανικά - Η συνταγή του Σαμ! Μία διαφορετική συνταγή για μαλακό και μελωμένο κατσίκι.",
+      "url": "https://www.star.gr/tv/psychagogia/masterchef/katsikaki-stin-katsarola-me-lahanika-i-sudagi-tou-sam",
+      "publishedAt": null
+    },
+    {
+      "title": "Καραμελωμένες πανσέτες - Ο Γιώργος έχει το τέλειο dressing! Καραμελωμένες πανσέτες - Ο Γιώργος έχει το τέλειο dressing! Δείτε τη συνταγή του Γιώργου Δημητριάδη για ψητές πανσέτες στα κάρβουνα.",
+      "url": "https://www.star.gr/tv/psychagogia/masterchef/karamelomenes-pansetes-o-giorgos-ehei-to-teleio-dressing",
+      "publishedAt": null
+    },
+    {
       "title": "MasterChef 2026 | Το πρώτο Τεστ Δημιουργικότητας της κόκκινης μπριγάδας! MasterChef 2026 | Το πρώτο Τεστ Δημιουργικότητας της κόκκινης μπριγάδας! Δευτέρα - Πέμπτη, στις 21:00",
       "url": "https://www.star.gr/tv/psychagogia/masterchef/masterchef-2026-to-proto-test-dimiourgikotitas-tis-kokkinis-brigadas",
       "publishedAt": null
@@ -872,6 +668,66 @@
     {
       "title": "MasterChef 2026 | Η 2η μπριγάδα μπαίνει στο πρώτο Τεστ Δημιουργικότητας της χρονιάς! MasterChef 2026 | Η 2η μπριγάδα μπαίνει στο πρώτο Τεστ Δημιουργικότητας της χρονιάς! Δευτέρα - Πέμπτη, στις 21:00",
       "url": "https://www.star.gr/tv/psychagogia/masterchef/masterchef-2026-i-2i-brigada-bainei-sto-proto-test-dimiourgikotitas-tis-hronias",
+      "publishedAt": null
+    },
+    {
+      "title": "MasterChef 2026 | Αυτά είναι τα δύο πιάτα αντιγραφής του Paco Morales για τον μεγάλο τελικό! MasterChef 2026 | Αυτά είναι τα δύο πιάτα αντιγραφής του Paco Morales για τον μεγάλο τελικό! Δες βήμα-βήμα τις συνταγές στις πληροφορίες επεισοδίου",
+      "url": "https://www.star.gr/tv/psychagogia/masterchef/masterchef-2026-auta-einai-ta-duo-piata-adigrafis-tou-paco-morales-gia-ton-megalo-teliko",
+      "publishedAt": null
+    },
+    {
+      "title": "MasterChef 2026 | Τα δύο πιάτα αντιγραφής που ετοίμασαν οι Javier & Sergio Torres για τους φιναλίστ! MasterChef 2026 | Τα δύο πιάτα αντιγραφής που ετοίμασαν οι Javier & Sergio Torres για τους φιναλίστ! Δες βήμα-βήμα τις συνταγές στις πληροφορίες επεισοδίου",
+      "url": "https://www.star.gr/tv/psychagogia/masterchef/masterchef-2026-ta-duo-piata-adigrafis-pou-etoimasan-oi-javier-sergio-torres-gia-tous-finalist",
+      "publishedAt": null
+    },
+    {
+      "title": "MasterChef 2026 | Αυτό είναι το πιάτο που οδηγεί στον τελικό του διαγωνισμού! MasterChef 2026 | Αυτό είναι το πιάτο που οδηγεί στον τελικό του διαγωνισμού! Δες βήμα-βήμα τη συνταγή στις πληροφορίες επεισοδίου",
+      "url": "https://www.star.gr/tv/psychagogia/masterchef/masterchef-2026-auto-einai-to-piato-pou-odigei-ston-teliko-tou-diagonismou",
+      "publishedAt": null
+    },
+    {
+      "title": "MasterChef 2026 | Ταξίδι από τον Ταΰγετο στη Μάνη | Νίκος Μπίλλης MasterChef 2026 | Ταξίδι από τον Ταΰγετο στη Μάνη | Νίκος Μπίλλης Δες βήμα-βήμα τη συνταγή στις πληροφορίες επεισοδίου",
+      "url": "https://www.star.gr/tv/psychagogia/masterchef/masterchef-2026-taxidi-apo-ton-taugeto-sti-mani-nikos-billis",
+      "publishedAt": null
+    },
+    {
+      "title": "MasterChef 2026 | Το πιάτο αντιγραφής του Γρηγόρη Κίκη θα κρίνει τον μεγάλο νικητή! MasterChef 2026 | Το πιάτο αντιγραφής του Γρηγόρη Κίκη θα κρίνει τον μεγάλο νικητή! Δες βήμα-βήμα τη συνταγή στις πληροφορίες επεισοδίου",
+      "url": "https://www.star.gr/tv/psychagogia/masterchef/masterchef-2026-to-piato-adigrafis-tou-grigori-kiki-tha-krinei-ton-megalo-nikiti",
+      "publishedAt": null
+    },
+    {
+      "title": "MasterChef 2026 | Τι κρύβουν οι τρεις καμπάνες που έφερε ο σεφ Δημήτρης Τασούλης; MasterChef 2026 | Τι κρύβουν οι τρεις καμπάνες που έφερε ο σεφ Δημήτρης Τασούλης; Δες βήμα-βήμα τη συνταγή στις πληροφορίες επεισοδίου",
+      "url": "https://www.star.gr/tv/psychagogia/masterchef/masterchef-2026-ti-kruvoun-oi-treis-kabanes-pou-efere-o-sef-dimitris-tasoulis",
+      "publishedAt": null
+    },
+    {
+      "title": "MasterChef 2026 | Dashi τομάτας με κοπανιστή Καλύμνου, κουλούρα και μύδια ποσέ | Μιχάλης Μάρθας MasterChef 2026 | Dashi τομάτας με κοπανιστή Καλύμνου, κουλούρα και μύδια ποσέ | Μιχάλης Μάρθας Δες βήμα-βήμα τη συνταγή στις πληροφορίες επεισοδίου",
+      "url": "https://www.star.gr/tv/psychagogia/masterchef/masterchef-2026-dashi-tomatas-me-kopanisti-kalumnou-kouloura-kai-mudia-pose-mihalis-marthas",
+      "publishedAt": null
+    },
+    {
+      "title": "MasterChef 2026 | Τσιπούρα ξηράς ωρίμανσης 10 ημερών με καρότα & ταμάρινθο | Νίκος Αποστολάκης MasterChef 2026 | Τσιπούρα ξηράς ωρίμανσης 10 ημερών με καρότα & ταμάρινθο | Νίκος Αποστολάκης Δες βήμα-βήμα τη συνταγή στις πληροφορίες επεισοδίου",
+      "url": "https://www.star.gr/tv/psychagogia/masterchef/masterchef-2026-tsipoura-xiras-orimansis-10-imeron-me-karota-tamarintho-nikos-apostolakis",
+      "publishedAt": null
+    },
+    {
+      "title": "MasterChef 2026 | Ραβανί Passion | Δημήτρης Χρονόπουλος MasterChef 2026 | Ραβανί Passion | Δημήτρης Χρονόπουλος Δευτέρα - Πέμπτη, στις 21:00",
+      "url": "https://www.star.gr/tv/psychagogia/masterchef/masterchef-2026-ravani-passion-dimitris-hronopoulos",
+      "publishedAt": null
+    },
+    {
+      "title": "MasterChef 2026 | Τσιπούρα με πράσο, σέλινο και αχλάδι | Χρήστος Σιδηρόπουλος MasterChef 2026 | Τσιπούρα με πράσο, σέλινο και αχλάδι | Χρήστος Σιδηρόπουλος Δες βήμα-βήμα τη συνταγή στις πληροφορίες επεισοδίου",
+      "url": "https://www.star.gr/tv/psychagogia/masterchef/masterchef-2026-tsipoura-me-praso-selino-kai-ahladi-hristos-sidiropoulos",
+      "publishedAt": null
+    },
+    {
+      "title": "MasterChef 2026 | «Deep in the Hay, Egg» | Αγγελική Χαραμή MasterChef 2026 | «Deep in the Hay, Egg» | Αγγελική Χαραμή Δες βήμα-βήμα τη συνταγή στις πληροφορίες επεισοδίου",
+      "url": "https://www.star.gr/tv/psychagogia/masterchef/masterchef-2026-deep-in-the-hay-egg-aggeliki-harami",
+      "publishedAt": null
+    },
+    {
+      "title": "MasterChef 2026 | Δοκιμασία αντιγραφής: Τριλογία μπακαλιάρου | Χρόνης Δαμαλάς MasterChef 2026 | Δοκιμασία αντιγραφής: Τριλογία μπακαλιάρου | Χρόνης Δαμαλάς Δες βήμα-βήμα τη συνταγή στις πληροφορίες επεισοδίου",
+      "url": "https://www.star.gr/tv/psychagogia/masterchef/masterchef-2026-dokimasia-adigrafis-trilogia-bakaliarou-hronis-damalas",
       "publishedAt": null
     },
     {
@@ -1032,6 +888,126 @@
     {
       "title": "MasterChef 2026 | Ο αυτοσχεδιασμός του Σαμ και η απόφαση των κριτών! MasterChef 2026 | Ο αυτοσχεδιασμός του Σαμ και η απόφαση των κριτών! Δευτέρα - Πέμπτη, στις 21:00",
       "url": "https://www.star.gr/tv/psychagogia/masterchef/masterchef-2026-o-autoshediasmos-tou-sam-kai-i-apofasi-ton-kriton",
+      "publishedAt": null
+    },
+    {
+      "title": "Πάνος Τελάλης Πάνος Τελάλης Γνωρίστε τον Πάνο - 29 ετών",
+      "url": "https://www.star.gr/tv/psychagogia/masterchef/panos-telalis",
+      "publishedAt": null
+    },
+    {
+      "title": "Τάσος Παυλίδης Τάσος Παυλίδης Γνωρίστε τον Κωνσταντίνο - 29 ετών",
+      "url": "https://www.star.gr/tv/psychagogia/masterchef/tasos-paulidis",
+      "publishedAt": null
+    },
+    {
+      "title": "Φίλιπ Βάκος Φίλιπ Βάκος Γνωρίστε τον Φίλιπ - 42 ετών",
+      "url": "https://www.star.gr/tv/psychagogia/masterchef/filip-vakos",
+      "publishedAt": null
+    },
+    {
+      "title": "Γιώργος Δημητριάδης Γιώργος Δημητριάδης Γνωρίστε τον Γιώργο - 31 ετών",
+      "url": "https://www.star.gr/tv/psychagogia/masterchef/giorgos-dimitriadis",
+      "publishedAt": null
+    },
+    {
+      "title": "Χρήστος Μουσιάρης Χρήστος Μουσιάρης Γνωρίστε τον Χρήστο - 30 ετών",
+      "url": "https://www.star.gr/tv/psychagogia/masterchef/hristos-mousiaris",
+      "publishedAt": null
+    },
+    {
+      "title": "Κωνσταντίνος Χαλουλάκος Κωνσταντίνος Χαλουλάκος Γνωρίστε τον Κωνσταντίνο - 37 ετών",
+      "url": "https://www.star.gr/tv/psychagogia/masterchef/konstadinos-haloulakos",
+      "publishedAt": null
+    },
+    {
+      "title": "Μενεξιά Μαυροπούλου Μενεξιά Μαυροπούλου Γνωρίστε την Μενεξιά - 30 ετών",
+      "url": "https://www.star.gr/tv/psychagogia/masterchef/menexia-mauropoulou",
+      "publishedAt": null
+    },
+    {
+      "title": "Γιώργος Πασσαδάκης Γιώργος Πασσαδάκης Γνωρίστε τον Γιώργο - 38 ετών",
+      "url": "https://www.star.gr/tv/psychagogia/masterchef/giorgos-passadakis",
+      "publishedAt": null
+    },
+    {
+      "title": "Ιωάννα Κοντοπούλου Ιωάννα Κοντοπούλου Γνωρίστε την Ιωάννα - 35 ετών",
+      "url": "https://www.star.gr/tv/psychagogia/masterchef/ioanna-kodopoulou",
+      "publishedAt": null
+    },
+    {
+      "title": "Γιάννης Ανυφαντάκης Γιάννης Ανυφαντάκης Γνωρίστε τον Γιάννη - 24 ετών",
+      "url": "https://www.star.gr/tv/psychagogia/masterchef/giannis-anufadakis",
+      "publishedAt": null
+    },
+    {
+      "title": "Φωτεινούλα Ντισνίτσα Φωτεινούλα Ντισνίτσα Γνωρίστε την Φωτεινούλα - 24 ετών",
+      "url": "https://www.star.gr/tv/psychagogia/masterchef/foteinoula-disnitsa",
+      "publishedAt": null
+    },
+    {
+      "title": "Γιώργος Κουρμουλάκης Γιώργος Κουρμουλάκης Γνωρίστε τον Γιώργο - 30 ετών",
+      "url": "https://www.star.gr/tv/psychagogia/masterchef/giorgos-kourmoulakis",
+      "publishedAt": null
+    },
+    {
+      "title": "Μιχάλης Κεχαγιόγλου Μιχάλης Κεχαγιόγλου Γνωρίστε τον Μιχάλη - 32 ετών",
+      "url": "https://www.star.gr/tv/psychagogia/masterchef/mihalis-kehagioglou",
+      "publishedAt": null
+    },
+    {
+      "title": "Πέτρος Ελευθεριάδης Πέτρος Ελευθεριάδης Γνωρίστε τον Πέτρο - 24 ετών",
+      "url": "https://www.star.gr/tv/psychagogia/masterchef/petros-eleutheriadis",
+      "publishedAt": null
+    },
+    {
+      "title": "Wasan Alhashimi Wasan Alhashimi Γνωρίστε την Wasan - 31 ετών",
+      "url": "https://www.star.gr/tv/psychagogia/masterchef/wasan-alhashimi",
+      "publishedAt": null
+    },
+    {
+      "title": "Ανδρέας Καλαντράνης Ανδρέας Καλαντράνης Γνωρίστε τον Ανδρέα - 30 ετών",
+      "url": "https://www.star.gr/tv/psychagogia/masterchef/andreas-kaladranis",
+      "publishedAt": null
+    },
+    {
+      "title": "Νίκος Ρήγας Νίκος Ρήγας Γνωρίστε τον Νίκο - 35 ετών",
+      "url": "https://www.star.gr/tv/psychagogia/masterchef/nikos-rigas",
+      "publishedAt": null
+    },
+    {
+      "title": "Γιώργος Αχλαδιώτης Γιώργος Αχλαδιώτης Γνωρίστε τον Γιώργο - 28 ετών",
+      "url": "https://www.star.gr/tv/psychagogia/masterchef/giorgos-ahladiotis",
+      "publishedAt": null
+    },
+    {
+      "title": "Παναγιώτης Καλημέρης Παναγιώτης Καλημέρης Γνωρίστε τον Παναγιώτη - 29 ετών",
+      "url": "https://www.star.gr/tv/psychagogia/masterchef/panagiotis-kalimeris",
+      "publishedAt": null
+    },
+    {
+      "title": "Βασίλης Αλεξόπουλος Βασίλης Αλεξόπουλος Γνωρίστε τον Βασίλη - 30 ετών",
+      "url": "https://www.star.gr/tv/psychagogia/masterchef/vasilis-alexopoulos",
+      "publishedAt": null
+    },
+    {
+      "title": "Κωνσταντίνα Μάστρου Κωνσταντίνα Μάστρου Γνωρίστε την Κωνσταντίνα - 25 ετών",
+      "url": "https://www.star.gr/tv/psychagogia/masterchef/konstadina-mastrou",
+      "publishedAt": null
+    },
+    {
+      "title": "Άρης Κασνέτση Άρης Κασνέτση Γνωρίστε τον Άρη - 20 ετών",
+      "url": "https://www.star.gr/tv/psychagogia/masterchef/aris-kasnetsi",
+      "publishedAt": null
+    },
+    {
+      "title": "Μάριος Μπίγαλης Μάριος Μπίγαλης Γνωρίστε τον Μάριο - 23 ετών",
+      "url": "https://www.star.gr/tv/psychagogia/masterchef/marios-bigalis",
+      "publishedAt": null
+    },
+    {
+      "title": "Άγγελος Ρουμελιώτης Άγγελος Ρουμελιώτης Γνωρίστε τον Άγγελο - 34 ετών",
+      "url": "https://www.star.gr/tv/psychagogia/masterchef/aggelos-roumeliotis",
       "publishedAt": null
     },
     {
