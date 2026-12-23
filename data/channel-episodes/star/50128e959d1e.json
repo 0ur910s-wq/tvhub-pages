@@ -1,13 +1,20 @@
 {
   "sourceUrl": "https://www.star.gr/tv/enimerosi/mesimeriano-deltio-eidiseon",
   "episodeListUrl": "https://www.star.gr/tv/enimerosi/mesimeriano-deltio-eidiseon",
-  "checkedAt": "2026-12-22T10:57:44+00:00",
-  "coverageNote": "296 καταχωρίσεις που επέστρεψε η επίσημη λίστα",
+  "checkedAt": "2026-12-23T11:07:26+00:00",
+  "coverageNote": "297 καταχωρίσεις που επέστρεψε η επίσημη λίστα",
   "episodes": [
     {
       "title": "Δες το video",
       "url": "https://www.star.gr/tv/enimerosi/mesimeriano-deltio-eidiseon/vt/2686",
       "publishedAt": null
+    },
+    {
+      "title": "22.12.2026 - Μεσημεριανό Δελτίο Ειδήσεων 22.12.2026 - Μεσημεριανό Δελτίο Ειδήσεων Με τον Γιώργο Ευγενίδη",
+      "url": "https://www.star.gr/tv/enimerosi/mesimeriano-deltio-eidiseon/22122026-mesimeriano-deltio-eidiseon",
+      "publishedAt": null,
+      "dateLabel": "Ημερομηνία στο επίσημο listing",
+      "dateText": "22/12/2026"
     },
     {
       "title": "21.12.2026 - Μεσημεριανό Δελτίο Ειδήσεων 21.12.2026 - Μεσημεριανό Δελτίο Ειδήσεων Με τον Γιώργο Ευγενίδη",
