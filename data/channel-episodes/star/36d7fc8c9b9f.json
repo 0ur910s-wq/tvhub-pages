@@ -1,217 +1,12 @@
 {
   "sourceUrl": "https://www.star.gr/tv/psychagogia/traction",
   "episodeListUrl": "https://www.star.gr/tv/psychagogia/traction",
-  "checkedAt": "2026-12-25T11:17:39+00:00",
+  "checkedAt": "2026-12-26T10:46:56+00:00",
   "coverageNote": "223 καταχωρίσεις που επέστρεψε η επίσημη λίστα",
   "episodes": [
     {
       "title": "TractioN",
       "url": "https://www.star.gr/tv/psychagogia/traction/",
-      "publishedAt": null
-    },
-    {
-      "title": "20122026 traction",
-      "url": "https://www.star.gr/tv/psychagogia/traction/20122026-traction",
-      "publishedAt": null
-    },
-    {
-      "title": "13122026 traction",
-      "url": "https://www.star.gr/tv/psychagogia/traction/13122026-traction",
-      "publishedAt": null
-    },
-    {
-      "title": "6122026 traction",
-      "url": "https://www.star.gr/tv/psychagogia/traction/6122026-traction",
-      "publishedAt": null
-    },
-    {
-      "title": "29112026 traction",
-      "url": "https://www.star.gr/tv/psychagogia/traction/29112026-traction",
-      "publishedAt": null
-    },
-    {
-      "title": "22112026 traction premiera",
-      "url": "https://www.star.gr/tv/psychagogia/traction/22112026-traction-premiera",
-      "publishedAt": null
-    },
-    {
-      "title": "traction 2652019",
-      "url": "https://www.star.gr/tv/psychagogia/traction/traction-2652019",
-      "publishedAt": null
-    },
-    {
-      "title": "traction 1952019",
-      "url": "https://www.star.gr/tv/psychagogia/traction/traction-1952019",
-      "publishedAt": null
-    },
-    {
-      "title": "traction 1252019",
-      "url": "https://www.star.gr/tv/psychagogia/traction/traction-1252019",
-      "publishedAt": null
-    },
-    {
-      "title": "traction 552019",
-      "url": "https://www.star.gr/tv/psychagogia/traction/traction-552019",
-      "publishedAt": null
-    },
-    {
-      "title": "traction 2142019",
-      "url": "https://www.star.gr/tv/psychagogia/traction/traction-2142019",
-      "publishedAt": null
-    },
-    {
-      "title": "traction 1442019 kalesmenos o vasilis haralabopoulos",
-      "url": "https://www.star.gr/tv/psychagogia/traction/traction-1442019-kalesmenos-o-vasilis-haralabopoulos",
-      "publishedAt": null
-    },
-    {
-      "title": "traction 742019 kalesmenos o dimitris skoulos",
-      "url": "https://www.star.gr/tv/psychagogia/traction/traction-742019-kalesmenos-o-dimitris-skoulos",
-      "publishedAt": null
-    },
-    {
-      "title": "traction 3132019 kalesmeni i euaggelia aravani",
-      "url": "https://www.star.gr/tv/psychagogia/traction/traction-3132019-kalesmeni-i-euaggelia-aravani",
-      "publishedAt": null
-    },
-    {
-      "title": "traction 2432019",
-      "url": "https://www.star.gr/tv/psychagogia/traction/traction-2432019",
-      "publishedAt": null
-    },
-    {
-      "title": "traction 1732019 kalesmenos o stan",
-      "url": "https://www.star.gr/tv/psychagogia/traction/traction-1732019-kalesmenos-o-stan",
-      "publishedAt": null
-    },
-    {
-      "title": "traction 1032019 kalesmeni i marietta galanomati",
-      "url": "https://www.star.gr/tv/psychagogia/traction/traction-1032019-kalesmeni-i-marietta-galanomati",
-      "publishedAt": null
-    },
-    {
-      "title": "traction 332019 kalesmenos o babis stokas",
-      "url": "https://www.star.gr/tv/psychagogia/traction/traction-332019-kalesmenos-o-babis-stokas",
-      "publishedAt": null
-    },
-    {
-      "title": "762026 traction",
-      "url": "https://www.star.gr/tv/psychagogia/traction/762026-traction",
-      "publishedAt": null
-    },
-    {
-      "title": "3152026 traction",
-      "url": "https://www.star.gr/tv/psychagogia/traction/3152026-traction",
-      "publishedAt": null
-    },
-    {
-      "title": "2452026 traction",
-      "url": "https://www.star.gr/tv/psychagogia/traction/2452026-traction",
-      "publishedAt": null
-    },
-    {
-      "title": "1752026 traction",
-      "url": "https://www.star.gr/tv/psychagogia/traction/1752026-traction",
-      "publishedAt": null
-    },
-    {
-      "title": "1052026 traction",
-      "url": "https://www.star.gr/tv/psychagogia/traction/1052026-traction",
-      "publishedAt": null
-    },
-    {
-      "title": "352026 traction",
-      "url": "https://www.star.gr/tv/psychagogia/traction/352026-traction",
-      "publishedAt": null
-    },
-    {
-      "title": "2642026 traction",
-      "url": "https://www.star.gr/tv/psychagogia/traction/2642026-traction",
-      "publishedAt": null
-    },
-    {
-      "title": "1942026 traction",
-      "url": "https://www.star.gr/tv/psychagogia/traction/1942026-traction",
-      "publishedAt": null
-    },
-    {
-      "title": "542026 traction",
-      "url": "https://www.star.gr/tv/psychagogia/traction/542026-traction",
-      "publishedAt": null
-    },
-    {
-      "title": "2932026 traction",
-      "url": "https://www.star.gr/tv/psychagogia/traction/2932026-traction",
-      "publishedAt": null
-    },
-    {
-      "title": "2232026 traction",
-      "url": "https://www.star.gr/tv/psychagogia/traction/2232026-traction",
-      "publishedAt": null
-    },
-    {
-      "title": "1532026 traction",
-      "url": "https://www.star.gr/tv/psychagogia/traction/1532026-traction",
-      "publishedAt": null
-    },
-    {
-      "title": "traction epeisodio 25",
-      "url": "https://www.star.gr/tv/psychagogia/traction/traction-epeisodio-25",
-      "publishedAt": null
-    },
-    {
-      "title": "traction epeisodio 24",
-      "url": "https://www.star.gr/tv/psychagogia/traction/traction-epeisodio-24",
-      "publishedAt": null
-    },
-    {
-      "title": "traction epeisodio 23",
-      "url": "https://www.star.gr/tv/psychagogia/traction/traction-epeisodio-23",
-      "publishedAt": null
-    },
-    {
-      "title": "traction epeisodio 22",
-      "url": "https://www.star.gr/tv/psychagogia/traction/traction-epeisodio-22",
-      "publishedAt": null
-    },
-    {
-      "title": "traction epeisodio 21",
-      "url": "https://www.star.gr/tv/psychagogia/traction/traction-epeisodio-21",
-      "publishedAt": null
-    },
-    {
-      "title": "traction epeisodio 20",
-      "url": "https://www.star.gr/tv/psychagogia/traction/traction-epeisodio-20",
-      "publishedAt": null
-    },
-    {
-      "title": "traction epeisodio 19",
-      "url": "https://www.star.gr/tv/psychagogia/traction/traction-epeisodio-19",
-      "publishedAt": null
-    },
-    {
-      "title": "traction epeisodio 18",
-      "url": "https://www.star.gr/tv/psychagogia/traction/traction-epeisodio-18",
-      "publishedAt": null
-    },
-    {
-      "title": "traction epeisodio 17",
-      "url": "https://www.star.gr/tv/psychagogia/traction/traction-epeisodio-17",
-      "publishedAt": null
-    },
-    {
-      "title": "traction epeisodio 16",
-      "url": "https://www.star.gr/tv/psychagogia/traction/traction-epeisodio-16",
-      "publishedAt": null
-    },
-    {
-      "title": "traction season 1 episode 15",
-      "url": "https://www.star.gr/tv/psychagogia/traction/traction-season-1-episode-15",
-      "publishedAt": null
-    },
-    {
-      "title": "traction epeisodio 14",
-      "url": "https://www.star.gr/tv/psychagogia/traction/traction-epeisodio-14",
       "publishedAt": null
     },
     {
@@ -275,184 +70,121 @@
       "publishedAt": null
     },
     {
-      "title": "traction 3052021",
-      "url": "https://www.star.gr/tv/psychagogia/traction/traction-3052021",
+      "title": "Δες το video",
+      "url": "https://www.star.gr/tv/psychagogia/traction/762026-traction",
       "publishedAt": null
     },
     {
-      "title": "traction 2352021 kalesmeni i hristina vrahali",
-      "url": "https://www.star.gr/tv/psychagogia/traction/traction-2352021-kalesmeni-i-hristina-vrahali",
-      "publishedAt": null
+      "title": "20.12.2026 - TractioN 20.12.2026 - TractioN Με τους Κώστα και Μάνο Στεφανή",
+      "url": "https://www.star.gr/tv/psychagogia/traction/20122026-traction",
+      "publishedAt": null,
+      "dateLabel": "Ημερομηνία στο επίσημο listing",
+      "dateText": "20/12/2026"
     },
     {
-      "title": "traction 1652021 kalesmeni i zeneviev mazari",
-      "url": "https://www.star.gr/tv/psychagogia/traction/traction-1652021-kalesmeni-i-zeneviev-mazari",
-      "publishedAt": null
+      "title": "13.12.2026 - TractioN 13.12.2026 - TractioN Με τους Κώστα και Μάνο Στεφανή",
+      "url": "https://www.star.gr/tv/psychagogia/traction/13122026-traction",
+      "publishedAt": null,
+      "dateLabel": "Ημερομηνία στο επίσημο listing",
+      "dateText": "13/12/2026"
     },
     {
-      "title": "traction 952021 mercedes s class",
-      "url": "https://www.star.gr/tv/psychagogia/traction/traction-952021-mercedes-s-class",
-      "publishedAt": null
+      "title": "6.12.2026 - TractioN 6.12.2026 - TractioN Με τους Κώστα και Μάνο Στεφανή!",
+      "url": "https://www.star.gr/tv/psychagogia/traction/6122026-traction",
+      "publishedAt": null,
+      "dateLabel": "Ημερομηνία στο επίσημο listing",
+      "dateText": "6/12/2026"
     },
     {
-      "title": "traction 2542021 porsche taycan",
-      "url": "https://www.star.gr/tv/psychagogia/traction/traction-2542021-porsche-taycan",
-      "publishedAt": null
+      "title": "29.11.2026 - TractioN 29.11.2026 - TractioN Με τους Κώστα και Μάνο Στεφανή!",
+      "url": "https://www.star.gr/tv/psychagogia/traction/29112026-traction",
+      "publishedAt": null,
+      "dateLabel": "Ημερομηνία στο επίσημο listing",
+      "dateText": "29/11/2026"
     },
     {
-      "title": "traction 1842021",
-      "url": "https://www.star.gr/tv/psychagogia/traction/traction-1842021",
-      "publishedAt": null
+      "title": "22.11.2026 - TractioN | Πρεμιέρα 22.11.2026 - TractioN | Πρεμιέρα Με τους Κώστα και Μάνο Στεφανή!",
+      "url": "https://www.star.gr/tv/psychagogia/traction/22112026-traction-premiera",
+      "publishedAt": null,
+      "dateLabel": "Ημερομηνία στο επίσημο listing",
+      "dateText": "22/11/2026"
     },
     {
-      "title": "traction 1142021 kalesmeni i faii xula",
-      "url": "https://www.star.gr/tv/psychagogia/traction/traction-1142021-kalesmeni-i-faii-xula",
-      "publishedAt": null
+      "title": "31.5.2026 - TractioN 31.5.2026 - TractioN Με τους Κώστα και Μάνο Στεφανή!",
+      "url": "https://www.star.gr/tv/psychagogia/traction/3152026-traction",
+      "publishedAt": null,
+      "dateLabel": "Ημερομηνία στο επίσημο listing",
+      "dateText": "31/5/2026"
     },
     {
-      "title": "traction 442021 kalesmenos o dimitris skoulos",
-      "url": "https://www.star.gr/tv/psychagogia/traction/traction-442021-kalesmenos-o-dimitris-skoulos",
-      "publishedAt": null
+      "title": "24.5.2026 - TractioN 24.5.2026 - TractioN Με τους Κώστα και Μάνο Στεφανή!",
+      "url": "https://www.star.gr/tv/psychagogia/traction/2452026-traction",
+      "publishedAt": null,
+      "dateLabel": "Ημερομηνία στο επίσημο listing",
+      "dateText": "24/5/2026"
     },
     {
-      "title": "traction 2832021 kalesmeni i anastasia padousi",
-      "url": "https://www.star.gr/tv/psychagogia/traction/traction-2832021-kalesmeni-i-anastasia-padousi",
-      "publishedAt": null
+      "title": "17.5.2026 - TractioN 17.5.2026 - TractioN Με τους Κώστα και Μάνο Στεφανή!",
+      "url": "https://www.star.gr/tv/psychagogia/traction/1752026-traction",
+      "publishedAt": null,
+      "dateLabel": "Ημερομηνία στο επίσημο listing",
+      "dateText": "17/5/2026"
     },
     {
-      "title": "traction 2132021",
-      "url": "https://www.star.gr/tv/psychagogia/traction/traction-2132021",
-      "publishedAt": null
+      "title": "10.5.2026 - TractioN 10.5.2026 - TractioN Καλεσμένος ο Θανάσης Κουρλαμπάς",
+      "url": "https://www.star.gr/tv/psychagogia/traction/1052026-traction",
+      "publishedAt": null,
+      "dateLabel": "Ημερομηνία στο επίσημο listing",
+      "dateText": "10/5/2026"
     },
     {
-      "title": "traction 1432021",
-      "url": "https://www.star.gr/tv/psychagogia/traction/traction-1432021",
-      "publishedAt": null
+      "title": "3.5.2026 - TractioN 3.5.2026 - TractioN Karting Challenge του TractioN!",
+      "url": "https://www.star.gr/tv/psychagogia/traction/352026-traction",
+      "publishedAt": null,
+      "dateLabel": "Ημερομηνία στο επίσημο listing",
+      "dateText": "3/5/2026"
     },
     {
-      "title": "traction 732021 toyota gr yaris",
-      "url": "https://www.star.gr/tv/psychagogia/traction/traction-732021-toyota-gr-yaris",
-      "publishedAt": null
+      "title": "26.4.2026 - TractioN 26.4.2026 - TractioN Καλεσμένος ο Βαγγέλης Αλεξανδρής",
+      "url": "https://www.star.gr/tv/psychagogia/traction/2642026-traction",
+      "publishedAt": null,
+      "dateLabel": "Ημερομηνία στο επίσημο listing",
+      "dateText": "26/4/2026"
     },
     {
-      "title": "962024 traction",
-      "url": "https://www.star.gr/tv/psychagogia/traction/962024-traction",
-      "publishedAt": null
+      "title": "19.4.2026 - TractioN 19.4.2026 - TractioN Καλεσμένη η Φωτεινή Τριχά",
+      "url": "https://www.star.gr/tv/psychagogia/traction/1942026-traction",
+      "publishedAt": null,
+      "dateLabel": "Ημερομηνία στο επίσημο listing",
+      "dateText": "19/4/2026"
     },
     {
-      "title": "262024 traction",
-      "url": "https://www.star.gr/tv/psychagogia/traction/262024-traction",
-      "publishedAt": null
+      "title": "5.4.2026 - TractioN 5.4.2026 - TractioN Καλεσμένος ο Γιώργος Πρίντεζης",
+      "url": "https://www.star.gr/tv/psychagogia/traction/542026-traction",
+      "publishedAt": null,
+      "dateLabel": "Ημερομηνία στο επίσημο listing",
+      "dateText": "5/4/2026"
     },
     {
-      "title": "2652024 traction",
-      "url": "https://www.star.gr/tv/psychagogia/traction/2652024-traction",
-      "publishedAt": null
+      "title": "29.3.2026 - TractioN 29.3.2026 - TractioN Καλεσμένη η Βαλεντίνα Καραγεωργίου",
+      "url": "https://www.star.gr/tv/psychagogia/traction/2932026-traction",
+      "publishedAt": null,
+      "dateLabel": "Ημερομηνία στο επίσημο listing",
+      "dateText": "29/3/2026"
     },
     {
-      "title": "1952024 traction",
-      "url": "https://www.star.gr/tv/psychagogia/traction/1952024-traction",
-      "publishedAt": null
+      "title": "22.3.2026 - TractioN 22.3.2026 - TractioN Καλεσμένος ο Αλέξανδρος Γκιννής",
+      "url": "https://www.star.gr/tv/psychagogia/traction/2232026-traction",
+      "publishedAt": null,
+      "dateLabel": "Ημερομηνία στο επίσημο listing",
+      "dateText": "22/3/2026"
     },
     {
-      "title": "1252024 traction",
-      "url": "https://www.star.gr/tv/psychagogia/traction/1252024-traction",
-      "publishedAt": null
-    },
-    {
-      "title": "2842024 traction",
-      "url": "https://www.star.gr/tv/psychagogia/traction/2842024-traction",
-      "publishedAt": null
-    },
-    {
-      "title": "2142024 traction",
-      "url": "https://www.star.gr/tv/psychagogia/traction/2142024-traction",
-      "publishedAt": null
-    },
-    {
-      "title": "1442024 traction",
-      "url": "https://www.star.gr/tv/psychagogia/traction/1442024-traction",
-      "publishedAt": null
-    },
-    {
-      "title": "742024 traction",
-      "url": "https://www.star.gr/tv/psychagogia/traction/742024-traction",
-      "publishedAt": null
-    },
-    {
-      "title": "3132024 traction",
-      "url": "https://www.star.gr/tv/psychagogia/traction/3132024-traction",
-      "publishedAt": null
-    },
-    {
-      "title": "1732024 traction",
-      "url": "https://www.star.gr/tv/psychagogia/traction/1732024-traction",
-      "publishedAt": null
-    },
-    {
-      "title": "1032024 traction",
-      "url": "https://www.star.gr/tv/psychagogia/traction/1032024-traction",
-      "publishedAt": null
-    },
-    {
-      "title": "traction 1272020 traction parking challenge",
-      "url": "https://www.star.gr/tv/psychagogia/traction/traction-1272020-traction-parking-challenge",
-      "publishedAt": null
-    },
-    {
-      "title": "traction 572020 kalesmenoi oi panagiotis madis paulos kagialismaria sakkari",
-      "url": "https://www.star.gr/tv/psychagogia/traction/traction-572020-kalesmenoi-oi-panagiotis-madis-paulos-kagialismaria-sakkari",
-      "publishedAt": null
-    },
-    {
-      "title": "traction 2862020 kalesmenos o leuteris petrounias",
-      "url": "https://www.star.gr/tv/psychagogia/traction/traction-2862020-kalesmenos-o-leuteris-petrounias",
-      "publishedAt": null
-    },
-    {
-      "title": "traction 2162020 kalesmenos o hristos loulis",
-      "url": "https://www.star.gr/tv/psychagogia/traction/traction-2162020-kalesmenos-o-hristos-loulis",
-      "publishedAt": null
-    },
-    {
-      "title": "traction 1462020 kalesmenos o panos ioannidis",
-      "url": "https://www.star.gr/tv/psychagogia/traction/traction-1462020-kalesmenos-o-panos-ioannidis",
-      "publishedAt": null
-    },
-    {
-      "title": "traction 762020",
-      "url": "https://www.star.gr/tv/psychagogia/traction/traction-762020",
-      "publishedAt": null
-    },
-    {
-      "title": "traction 542020 kalesmeni i zeneviev mazari",
-      "url": "https://www.star.gr/tv/psychagogia/traction/traction-542020-kalesmeni-i-zeneviev-mazari",
-      "publishedAt": null
-    },
-    {
-      "title": "traction 2932020 kalesmenos o aimilios heilakis",
-      "url": "https://www.star.gr/tv/psychagogia/traction/traction-2932020-kalesmenos-o-aimilios-heilakis",
-      "publishedAt": null
-    },
-    {
-      "title": "traction 2232020 kalesmenos o pugmalion dadakaridis",
-      "url": "https://www.star.gr/tv/psychagogia/traction/traction-2232020-kalesmenos-o-pugmalion-dadakaridis",
-      "publishedAt": null
-    },
-    {
-      "title": "traction 1532020",
-      "url": "https://www.star.gr/tv/psychagogia/traction/traction-1532020",
-      "publishedAt": null
-    },
-    {
-      "title": "traction 832020 kalesmenos o mihalis levedogiannis",
-      "url": "https://www.star.gr/tv/psychagogia/traction/traction-832020-kalesmenos-o-mihalis-levedogiannis",
-      "publishedAt": null
-    },
-    {
-      "title": "traction 132020 kalesmeni i dora makrugianni",
-      "url": "https://www.star.gr/tv/psychagogia/traction/traction-132020-kalesmeni-i-dora-makrugianni",
-      "publishedAt": null
+      "title": "15.3.2026 - TractioN 15.3.2026 - TractioN Με τους Κώστα και Μάνο Στεφανή!",
+      "url": "https://www.star.gr/tv/psychagogia/traction/1532026-traction",
+      "publishedAt": null,
+      "dateLabel": "Ημερομηνία στο επίσημο listing",
+      "dateText": "15/3/2026"
     },
     {
       "title": "8.3.2026 - TractioN 8.3.2026 - TractioN Καλεσμένος ο Μάνος Πανταζής",
@@ -698,6 +430,90 @@
       "publishedAt": null,
       "dateLabel": "Ημερομηνία στο επίσημο listing",
       "dateText": "24/11/2024"
+    },
+    {
+      "title": "9.6.2024 - TractioN 9.6.2024 - TractioN Με τον Κώστα και τον Μάνο Στεφανή",
+      "url": "https://www.star.gr/tv/psychagogia/traction/962024-traction",
+      "publishedAt": null,
+      "dateLabel": "Ημερομηνία στο επίσημο listing",
+      "dateText": "9/6/2024"
+    },
+    {
+      "title": "2.6.2024 - TractioN 2.6.2024 - TractioN Με τον Κώστα και τον Μάνο Στεφανή",
+      "url": "https://www.star.gr/tv/psychagogia/traction/262024-traction",
+      "publishedAt": null,
+      "dateLabel": "Ημερομηνία στο επίσημο listing",
+      "dateText": "2/6/2024"
+    },
+    {
+      "title": "26.5.2024 - TractioN 26.5.2024 - TractioN Καλεσμένος ο Κώστας Μακεδόνας",
+      "url": "https://www.star.gr/tv/psychagogia/traction/2652024-traction",
+      "publishedAt": null,
+      "dateLabel": "Ημερομηνία στο επίσημο listing",
+      "dateText": "26/5/2024"
+    },
+    {
+      "title": "19.5.2024 - TractioN 19.5.2024 - TractioN Καλεσμένος ο Αντώνης Τσαπατάκης",
+      "url": "https://www.star.gr/tv/psychagogia/traction/1952024-traction",
+      "publishedAt": null,
+      "dateLabel": "Ημερομηνία στο επίσημο listing",
+      "dateText": "19/5/2024"
+    },
+    {
+      "title": "12.5.2024 - TractioN 12.5.2024 - TractioN Καλεσμένη η Δέσποινα Καμπούρη",
+      "url": "https://www.star.gr/tv/psychagogia/traction/1252024-traction",
+      "publishedAt": null,
+      "dateLabel": "Ημερομηνία στο επίσημο listing",
+      "dateText": "12/5/2024"
+    },
+    {
+      "title": "28.4.2024 - TractioN 28.4.2024 - TractioN Με τον Κώστα και τον Μάνο Στεφανή",
+      "url": "https://www.star.gr/tv/psychagogia/traction/2842024-traction",
+      "publishedAt": null,
+      "dateLabel": "Ημερομηνία στο επίσημο listing",
+      "dateText": "28/4/2024"
+    },
+    {
+      "title": "21.4.2024 - TractioN 21.4.2024 - TractioN Καλεσμένος ο Πάνος Δημάκης",
+      "url": "https://www.star.gr/tv/psychagogia/traction/2142024-traction",
+      "publishedAt": null,
+      "dateLabel": "Ημερομηνία στο επίσημο listing",
+      "dateText": "21/4/2024"
+    },
+    {
+      "title": "14.4.2024 - TractioN 14.4.2024 - TractioN Καλεσμένη η Σοφία Μαλκογεώργου",
+      "url": "https://www.star.gr/tv/psychagogia/traction/1442024-traction",
+      "publishedAt": null,
+      "dateLabel": "Ημερομηνία στο επίσημο listing",
+      "dateText": "14/4/2024"
+    },
+    {
+      "title": "7.4.2024 - TractioN 7.4.2024 - TractioN Καλεσμένος ο Γιώργος Λέντζας",
+      "url": "https://www.star.gr/tv/psychagogia/traction/742024-traction",
+      "publishedAt": null,
+      "dateLabel": "Ημερομηνία στο επίσημο listing",
+      "dateText": "7/4/2024"
+    },
+    {
+      "title": "31.3.2024 - TractioN 31.3.2024 - TractioN Με τον Κώστα και τον Μάνο Στεφανή",
+      "url": "https://www.star.gr/tv/psychagogia/traction/3132024-traction",
+      "publishedAt": null,
+      "dateLabel": "Ημερομηνία στο επίσημο listing",
+      "dateText": "31/3/2024"
+    },
+    {
+      "title": "17.3.2024 - TractioN 17.3.2024 - TractioN Καλεσμένη η Δώρα Παντέλη",
+      "url": "https://www.star.gr/tv/psychagogia/traction/1732024-traction",
+      "publishedAt": null,
+      "dateLabel": "Ημερομηνία στο επίσημο listing",
+      "dateText": "17/3/2024"
+    },
+    {
+      "title": "10.3.2024 - TractioN 10.3.2024 - TractioN Καλεσμένος ο Νίκος Ψαρράς",
+      "url": "https://www.star.gr/tv/psychagogia/traction/1032024-traction",
+      "publishedAt": null,
+      "dateLabel": "Ημερομηνία στο επίσημο listing",
+      "dateText": "10/3/2024"
     },
     {
       "title": "3.3.2024 - TractioN 3.3.2024 - TractioN Καλεσμένος ο Ρένος Ρώτας",
@@ -1036,6 +852,90 @@
       "dateText": "28/11/2021"
     },
     {
+      "title": "TRACTION - 30.5.2021 - Το τελευταίο επεισόδιο της σεζόν! TRACTION - 30.5.2021 - Το τελευταίο επεισόδιο της σεζόν! Με τους Κώστα και Μάνο Στεφανή για 4η συνεχόμενη χρονιά στο Star!",
+      "url": "https://www.star.gr/tv/psychagogia/traction/traction-3052021",
+      "publishedAt": null,
+      "dateLabel": "Ημερομηνία στο επίσημο listing",
+      "dateText": "30/5/2021"
+    },
+    {
+      "title": "TRACTION - 23.5.2021 - Καλεσμένη η Χριστίνα Βραχάλη TRACTION - 23.5.2021 - Καλεσμένη η Χριστίνα Βραχάλη Με τους Κώστα και Μάνο Στεφανή για 4η συνεχόμενη χρονιά στο Star!",
+      "url": "https://www.star.gr/tv/psychagogia/traction/traction-2352021-kalesmeni-i-hristina-vrahali",
+      "publishedAt": null,
+      "dateLabel": "Ημερομηνία στο επίσημο listing",
+      "dateText": "23/5/2021"
+    },
+    {
+      "title": "TRACTION - 16.5.2021 - Καλεσμένη η Ζενεβιέβ Μαζαρί TRACTION - 16.5.2021 - Καλεσμένη η Ζενεβιέβ Μαζαρί Με τους Κώστα και Μάνο Στεφανή για 4η συνεχόμενη χρονιά στο Star!",
+      "url": "https://www.star.gr/tv/psychagogia/traction/traction-1652021-kalesmeni-i-zeneviev-mazari",
+      "publishedAt": null,
+      "dateLabel": "Ημερομηνία στο επίσημο listing",
+      "dateText": "16/5/2021"
+    },
+    {
+      "title": "TRACTION - 9.5.2021 - Mercedes S-Class! TRACTION - 9.5.2021 - Mercedes S-Class! Με τους Κώστα και Μάνο Στεφανή για 4η συνεχόμενη χρονιά στο Star!",
+      "url": "https://www.star.gr/tv/psychagogia/traction/traction-952021-mercedes-s-class",
+      "publishedAt": null,
+      "dateLabel": "Ημερομηνία στο επίσημο listing",
+      "dateText": "9/5/2021"
+    },
+    {
+      "title": "TRACTION - 25.4.2021 - Porsche Taycan! TRACTION - 25.4.2021 - Porsche Taycan! Με τους Κώστα και Μάνο Στεφανή για 4η συνεχόμενη χρονιά στο Star!",
+      "url": "https://www.star.gr/tv/psychagogia/traction/traction-2542021-porsche-taycan",
+      "publishedAt": null,
+      "dateLabel": "Ημερομηνία στο επίσημο listing",
+      "dateText": "25/4/2021"
+    },
+    {
+      "title": "TRACTION - 18.4.2021 - Καλεσμένος ο Γιάννης Στάνκογλου! TRACTION - 18.4.2021 - Καλεσμένος ο Γιάννης Στάνκογλου! Με τους Κώστα και Μάνο Στεφανή για 4η συνεχόμενη χρονιά στο Star!",
+      "url": "https://www.star.gr/tv/psychagogia/traction/traction-1842021",
+      "publishedAt": null,
+      "dateLabel": "Ημερομηνία στο επίσημο listing",
+      "dateText": "18/4/2021"
+    },
+    {
+      "title": "TRACTION - 11.4.2021 - Καλεσμένη η Φαίη Ξυλά! TRACTION - 11.4.2021 - Καλεσμένη η Φαίη Ξυλά! Με τους Κώστα και Μάνο Στεφανή για 4η συνεχόμενη χρονιά στο Star!",
+      "url": "https://www.star.gr/tv/psychagogia/traction/traction-1142021-kalesmeni-i-faii-xula",
+      "publishedAt": null,
+      "dateLabel": "Ημερομηνία στο επίσημο listing",
+      "dateText": "11/4/2021"
+    },
+    {
+      "title": "TRACTION - 4.4.2021 - Καλεσμένος ο Δημήτρης Σκουλός! TRACTION - 4.4.2021 - Καλεσμένος ο Δημήτρης Σκουλός! Με τους Κώστα και Μάνο Στεφανή για 4η συνεχόμενη χρονιά στο Star!",
+      "url": "https://www.star.gr/tv/psychagogia/traction/traction-442021-kalesmenos-o-dimitris-skoulos",
+      "publishedAt": null,
+      "dateLabel": "Ημερομηνία στο επίσημο listing",
+      "dateText": "4/4/2021"
+    },
+    {
+      "title": "TRACTION - 28.3.2021 - Καλεσμένη η Αναστασία Παντούση! TRACTION - 28.3.2021 - Καλεσμένη η Αναστασία Παντούση! Με τους Κώστα και Μάνο Στεφανή για 4η συνεχόμενη χρονιά στο Star!",
+      "url": "https://www.star.gr/tv/psychagogia/traction/traction-2832021-kalesmeni-i-anastasia-padousi",
+      "publishedAt": null,
+      "dateLabel": "Ημερομηνία στο επίσημο listing",
+      "dateText": "28/3/2021"
+    },
+    {
+      "title": "TRACTION - 21.3.2021 TRACTION - 21.3.2021 Με τους Κώστα και Μάνο Στεφανή για 4η συνεχόμενη χρονιά στο Star!",
+      "url": "https://www.star.gr/tv/psychagogia/traction/traction-2132021",
+      "publishedAt": null,
+      "dateLabel": "Ημερομηνία στο επίσημο listing",
+      "dateText": "21/3/2021"
+    },
+    {
+      "title": "TRACTION - 14.3.2021 - Καλεσμένοι οι Duo Fina TRACTION - 14.3.2021 - Καλεσμένοι οι Duo Fina Με τους Κώστα και Μάνο Στεφανή για 4η συνεχόμενη χρονιά στο Star!",
+      "url": "https://www.star.gr/tv/psychagogia/traction/traction-1432021",
+      "publishedAt": null,
+      "dateLabel": "Ημερομηνία στο επίσημο listing",
+      "dateText": "14/3/2021"
+    },
+    {
+      "title": "TRACTION - 7.3.2021 - Toyota GR Yaris TRACTION - 7.3.2021 - Toyota GR Yaris Με τους Κώστα και Μάνο Στεφανή για 4η συνεχόμενη χρονιά στο Star!",
+      "url": "https://www.star.gr/tv/psychagogia/traction/traction-732021-toyota-gr-yaris",
+      "publishedAt": null,
+      "dateLabel": "Ημερομηνία στο επίσημο listing",
+      "dateText": "7/3/2021"
+    },
+    {
       "title": "TRACTION - 28.2.2021 - Καλεσμένος ο Λεωνίδας Κακούρης! TRACTION - 28.2.2021 - Καλεσμένος ο Λεωνίδας Κακούρης! Με τους Κώστα και Μάνο Στεφανή για 4η συνεχόμενη χρονιά στο Star!",
       "url": "https://www.star.gr/tv/psychagogia/traction/traction-2822021-kalesmenos-o-leonidas-kakouris",
       "publishedAt": null,
@@ -1120,6 +1020,90 @@
       "dateText": "29/11/2020"
     },
     {
+      "title": "TRACTION - 12.7.2020 - TractioN Parking Challenge! TRACTION - 12.7.2020 - TractioN Parking Challenge! Με τους Κώστα και Μάνο Στεφανή για 3η συνεχόμενη χρονιά στο Star!",
+      "url": "https://www.star.gr/tv/psychagogia/traction/traction-1272020-traction-parking-challenge",
+      "publishedAt": null,
+      "dateLabel": "Ημερομηνία στο επίσημο listing",
+      "dateText": "12/7/2020"
+    },
+    {
+      "title": "TRACTION - 5.7.2020 - Καλεσμένοι οι Παναγιώτης Μάντης, Παύλος Καγιαλής,Μαρία Σάκκαρη! TRACTION - 5.7.2020 - Καλεσμένοι οι Παναγιώτης Μάντης, Παύλος Καγιαλής,Μαρία Σάκκαρη! Με τους Κώστα και Μάνο Στεφανή για 3η συνεχόμενη χρονιά στο Star!",
+      "url": "https://www.star.gr/tv/psychagogia/traction/traction-572020-kalesmenoi-oi-panagiotis-madis-paulos-kagialismaria-sakkari",
+      "publishedAt": null,
+      "dateLabel": "Ημερομηνία στο επίσημο listing",
+      "dateText": "5/7/2020"
+    },
+    {
+      "title": "TRACTION - 28.6.2020 - Καλεσμένος ο Λευτέρης Πετρούνιας! TRACTION - 28.6.2020 - Καλεσμένος ο Λευτέρης Πετρούνιας! Με τους Κώστα και Μάνο Στεφανή για 3η συνεχόμενη χρονιά στο Star!",
+      "url": "https://www.star.gr/tv/psychagogia/traction/traction-2862020-kalesmenos-o-leuteris-petrounias",
+      "publishedAt": null,
+      "dateLabel": "Ημερομηνία στο επίσημο listing",
+      "dateText": "28/6/2020"
+    },
+    {
+      "title": "TRACTION - 21.6.2020 - Καλεσμένος ο Χρήστος Λούλης! TRACTION - 21.6.2020 - Καλεσμένος ο Χρήστος Λούλης! Με τους Κώστα και Μάνο Στεφανή για 3η συνεχόμενη χρονιά στο Star!",
+      "url": "https://www.star.gr/tv/psychagogia/traction/traction-2162020-kalesmenos-o-hristos-loulis",
+      "publishedAt": null,
+      "dateLabel": "Ημερομηνία στο επίσημο listing",
+      "dateText": "21/6/2020"
+    },
+    {
+      "title": "TRACTION - 14.6.2020 - Καλεσμένος ο Πάνος Ιωαννίδης! TRACTION - 14.6.2020 - Καλεσμένος ο Πάνος Ιωαννίδης! Με τους Κώστα και Μάνο Στεφανή για 3η συνεχόμενη χρονιά στο Star!",
+      "url": "https://www.star.gr/tv/psychagogia/traction/traction-1462020-kalesmenos-o-panos-ioannidis",
+      "publishedAt": null,
+      "dateLabel": "Ημερομηνία στο επίσημο listing",
+      "dateText": "14/6/2020"
+    },
+    {
+      "title": "TRACTION - 7.6.2020 TRACTION - 7.6.2020 Με τους Κώστα και Μάνο Στεφανή για 3η συνεχόμενη χρονιά στο Star!",
+      "url": "https://www.star.gr/tv/psychagogia/traction/traction-762020",
+      "publishedAt": null,
+      "dateLabel": "Ημερομηνία στο επίσημο listing",
+      "dateText": "7/6/2020"
+    },
+    {
+      "title": "TRACTION - 5.4.2020 - Καλεσμένη η Ζενεβιέβ Μαζαρί! TRACTION - 5.4.2020 - Καλεσμένη η Ζενεβιέβ Μαζαρί! Με τους Κώστα και Μάνο Στεφανή για 3η συνεχόμενη χρονιά στο Star!",
+      "url": "https://www.star.gr/tv/psychagogia/traction/traction-542020-kalesmeni-i-zeneviev-mazari",
+      "publishedAt": null,
+      "dateLabel": "Ημερομηνία στο επίσημο listing",
+      "dateText": "5/4/2020"
+    },
+    {
+      "title": "TRACTION - 29.3.2020 - Καλεσμένος ο Αιμίλιος Χειλάκης! TRACTION - 29.3.2020 - Καλεσμένος ο Αιμίλιος Χειλάκης! Με τους Κώστα και Μάνο Στεφανή για 3η συνεχόμενη χρονιά στο Star!",
+      "url": "https://www.star.gr/tv/psychagogia/traction/traction-2932020-kalesmenos-o-aimilios-heilakis",
+      "publishedAt": null,
+      "dateLabel": "Ημερομηνία στο επίσημο listing",
+      "dateText": "29/3/2020"
+    },
+    {
+      "title": "TRACTION - 22.3.2020 - Καλεσμένος ο Πυγμαλίων Δαδακαρίδης! TRACTION - 22.3.2020 - Καλεσμένος ο Πυγμαλίων Δαδακαρίδης! Με τους Κώστα και Μάνο Στεφανή για 3η συνεχόμενη χρονιά στο Star!",
+      "url": "https://www.star.gr/tv/psychagogia/traction/traction-2232020-kalesmenos-o-pugmalion-dadakaridis",
+      "publishedAt": null,
+      "dateLabel": "Ημερομηνία στο επίσημο listing",
+      "dateText": "22/3/2020"
+    },
+    {
+      "title": "TRACTION - 15.3.2020 TRACTION - 15.3.2020 Με τους Κώστα και Μάνο Στεφανή για 3η συνεχόμενη χρονιά στο Star!",
+      "url": "https://www.star.gr/tv/psychagogia/traction/traction-1532020",
+      "publishedAt": null,
+      "dateLabel": "Ημερομηνία στο επίσημο listing",
+      "dateText": "15/3/2020"
+    },
+    {
+      "title": "TRACTION - 8.3.2020 - Καλεσμένος ο Μιχάλης Λεβεντογιάννης! TRACTION - 8.3.2020 - Καλεσμένος ο Μιχάλης Λεβεντογιάννης! Με τους Κώστα και Μάνο Στεφανή για 3η συνεχόμενη χρονιά στο Star!",
+      "url": "https://www.star.gr/tv/psychagogia/traction/traction-832020-kalesmenos-o-mihalis-levedogiannis",
+      "publishedAt": null,
+      "dateLabel": "Ημερομηνία στο επίσημο listing",
+      "dateText": "8/3/2020"
+    },
+    {
+      "title": "TRACTION - 1.3.2020 - Καλεσμένη η Ντόρα Μακρυγιάννη TRACTION - 1.3.2020 - Καλεσμένη η Ντόρα Μακρυγιάννη Με τους Κώστα και Μάνο Στεφανή για 3η συνεχόμενη χρονιά στο Star!",
+      "url": "https://www.star.gr/tv/psychagogia/traction/traction-132020-kalesmeni-i-dora-makrugianni",
+      "publishedAt": null,
+      "dateLabel": "Ημερομηνία στο επίσημο listing",
+      "dateText": "1/3/2020"
+    },
+    {
       "title": "TRACTION - 23.2.2020 - Καλεσμένη η Τζώρτζια Γεωργίου! TRACTION - 23.2.2020 - Καλεσμένη η Τζώρτζια Γεωργίου! Με τους Κώστα και Μάνο Στεφανή για 3η συνεχόμενη χρονιά στο Star!",
       "url": "https://www.star.gr/tv/psychagogia/traction/traction-2322020",
       "publishedAt": null,
@@ -1202,6 +1186,90 @@
       "publishedAt": null,
       "dateLabel": "Ημερομηνία στο επίσημο listing",
       "dateText": "24/11/2019"
+    },
+    {
+      "title": "TRACTION - 26.5.2019 - Parking Challenge! TRACTION - 26.5.2019 - Parking Challenge! Με τους Κώστα και Μάνο Στεφανή για 2η συνεχόμενη χρονιά στο Star!",
+      "url": "https://www.star.gr/tv/psychagogia/traction/traction-2652019",
+      "publishedAt": null,
+      "dateLabel": "Ημερομηνία στο επίσημο listing",
+      "dateText": "26/5/2019"
+    },
+    {
+      "title": "TRACTION - 19.5.2019 TRACTION - 19.5.2019 Με τους Κώστα και Μάνο Στεφανή για 2η συνεχόμενη χρονιά στο Star!",
+      "url": "https://www.star.gr/tv/psychagogia/traction/traction-1952019",
+      "publishedAt": null,
+      "dateLabel": "Ημερομηνία στο επίσημο listing",
+      "dateText": "19/5/2019"
+    },
+    {
+      "title": "TRACTION - 12.5.2019 TRACTION - 12.5.2019 Με τους Κώστα και Μάνο Στεφανή για 2η συνεχόμενη χρονιά στο Star!",
+      "url": "https://www.star.gr/tv/psychagogia/traction/traction-1252019",
+      "publishedAt": null,
+      "dateLabel": "Ημερομηνία στο επίσημο listing",
+      "dateText": "12/5/2019"
+    },
+    {
+      "title": "TRACTION - 5.5.2019 TRACTION - 5.5.2019 Με τους Κώστα και Μάνο Στεφανή για 2η συνεχόμενη χρονιά στο Star!",
+      "url": "https://www.star.gr/tv/psychagogia/traction/traction-552019",
+      "publishedAt": null,
+      "dateLabel": "Ημερομηνία στο επίσημο listing",
+      "dateText": "5/5/2019"
+    },
+    {
+      "title": "TRACTION - 21.4.2019 TRACTION - 21.4.2019 Με τους Κώστα και Μάνο Στεφανή για 2η συνεχόμενη χρονιά στο Star!",
+      "url": "https://www.star.gr/tv/psychagogia/traction/traction-2142019",
+      "publishedAt": null,
+      "dateLabel": "Ημερομηνία στο επίσημο listing",
+      "dateText": "21/4/2019"
+    },
+    {
+      "title": "TRACTION - 14.4.2019 - Καλεσμένος ο Βασίλης Χαραλαμπόπουλος! TRACTION - 14.4.2019 - Καλεσμένος ο Βασίλης Χαραλαμπόπουλος! Με τους Κώστα και Μάνο Στεφανή για 2η συνεχόμενη χρονιά στο Star!",
+      "url": "https://www.star.gr/tv/psychagogia/traction/traction-1442019-kalesmenos-o-vasilis-haralabopoulos",
+      "publishedAt": null,
+      "dateLabel": "Ημερομηνία στο επίσημο listing",
+      "dateText": "14/4/2019"
+    },
+    {
+      "title": "TRACTION - 7.4.2019 - Καλεσμένος ο Δημήτρης Σκουλός! TRACTION - 7.4.2019 - Καλεσμένος ο Δημήτρης Σκουλός! Με τους Κώστα και Μάνο Στεφανή για 2η συνεχόμενη χρονιά στο Star!",
+      "url": "https://www.star.gr/tv/psychagogia/traction/traction-742019-kalesmenos-o-dimitris-skoulos",
+      "publishedAt": null,
+      "dateLabel": "Ημερομηνία στο επίσημο listing",
+      "dateText": "7/4/2019"
+    },
+    {
+      "title": "TRACTION - 31.3.2019 - Καλεσμένη η Ευαγγελία Αραβανή! TRACTION - 31.3.2019 - Καλεσμένη η Ευαγγελία Αραβανή! Με τους Κώστα και Μάνο Στεφανή για 2η συνεχόμενη χρονιά στο Star!",
+      "url": "https://www.star.gr/tv/psychagogia/traction/traction-3132019-kalesmeni-i-euaggelia-aravani",
+      "publishedAt": null,
+      "dateLabel": "Ημερομηνία στο επίσημο listing",
+      "dateText": "31/3/2019"
+    },
+    {
+      "title": "TRACTION - 24.3.2019 TRACTION - 24.3.2019 Με τους Κώστα και Μάνο Στεφανή για 2η συνεχόμενη χρονιά στο Star!",
+      "url": "https://www.star.gr/tv/psychagogia/traction/traction-2432019",
+      "publishedAt": null,
+      "dateLabel": "Ημερομηνία στο επίσημο listing",
+      "dateText": "24/3/2019"
+    },
+    {
+      "title": "TRACTION - 17.3.2019 - Καλεσμένος ο Stan! TRACTION - 17.3.2019 - Καλεσμένος ο Stan! Με τους Κώστα και Μάνο Στεφανή για 2η συνεχόμενη χρονιά στο Star!",
+      "url": "https://www.star.gr/tv/psychagogia/traction/traction-1732019-kalesmenos-o-stan",
+      "publishedAt": null,
+      "dateLabel": "Ημερομηνία στο επίσημο listing",
+      "dateText": "17/3/2019"
+    },
+    {
+      "title": "TRACTION - 10.3.2019 - Καλεσμένη η Μαριέττα Γαλανομάτη! TRACTION - 10.3.2019 - Καλεσμένη η Μαριέττα Γαλανομάτη! Με τους Κώστα και Μάνο Στεφανή για 2η συνεχόμενη χρονιά στο Star!",
+      "url": "https://www.star.gr/tv/psychagogia/traction/traction-1032019-kalesmeni-i-marietta-galanomati",
+      "publishedAt": null,
+      "dateLabel": "Ημερομηνία στο επίσημο listing",
+      "dateText": "10/3/2019"
+    },
+    {
+      "title": "TRACTION - 3.3.2019 - Καλεσμένος ο Μπάμπης Στόκας! TRACTION - 3.3.2019 - Καλεσμένος ο Μπάμπης Στόκας! Με τους Κώστα και Μάνο Στεφανή για 2η συνεχόμενη χρονιά στο Star!",
+      "url": "https://www.star.gr/tv/psychagogia/traction/traction-332019-kalesmenos-o-babis-stokas",
+      "publishedAt": null,
+      "dateLabel": "Ημερομηνία στο επίσημο listing",
+      "dateText": "3/3/2019"
     },
     {
       "title": "TRACTION - 24.2.2019 TRACTION - 24.2.2019 Με τους Κώστα και Μάνο Στεφανή για 2η συνεχόμενη χρονιά στο Star!",
@@ -1291,6 +1359,66 @@
       "publishedAt": null,
       "dateLabel": "Ημερομηνία στο επίσημο listing",
       "dateText": "18/11/2018"
+    },
+    {
+      "title": "TractioN - Επεισόδιο 25 TractioN - Επεισόδιο 25 Με τους Κώστα και Μάνο Στεφανή",
+      "url": "https://www.star.gr/tv/psychagogia/traction/traction-epeisodio-25",
+      "publishedAt": null
+    },
+    {
+      "title": "Traction - Επεισόδιο 24 Traction - Επεισόδιο 24 Με τους Κώστα και Μάνο Στεφανή",
+      "url": "https://www.star.gr/tv/psychagogia/traction/traction-epeisodio-24",
+      "publishedAt": null
+    },
+    {
+      "title": "Traction - Επεισόδιο 23 Traction - Επεισόδιο 23 Με τους Κώστα και Μάνο Στεφανή",
+      "url": "https://www.star.gr/tv/psychagogia/traction/traction-epeisodio-23",
+      "publishedAt": null
+    },
+    {
+      "title": "Traction - Επεισόδιο 22 Traction - Επεισόδιο 22 Με τους Κώστα και Μάνο Στεφανή",
+      "url": "https://www.star.gr/tv/psychagogia/traction/traction-epeisodio-22",
+      "publishedAt": null
+    },
+    {
+      "title": "Traction - Επεισόδιο 21 Traction - Επεισόδιο 21 Με τους Κώστα και Μάνο Στεφανή",
+      "url": "https://www.star.gr/tv/psychagogia/traction/traction-epeisodio-21",
+      "publishedAt": null
+    },
+    {
+      "title": "Traction - Επεισόδιο 20 Traction - Επεισόδιο 20 Με τους Κώστα και Μάνο Στεφανή",
+      "url": "https://www.star.gr/tv/psychagogia/traction/traction-epeisodio-20",
+      "publishedAt": null
+    },
+    {
+      "title": "Traction - Επεισόδιο 19 Traction - Επεισόδιο 19 Mε τους Κώστα και Μάνο Στεφανή",
+      "url": "https://www.star.gr/tv/psychagogia/traction/traction-epeisodio-19",
+      "publishedAt": null
+    },
+    {
+      "title": "Traction - Επεισόδιο 18 Traction - Επεισόδιο 18 Με τους Κώστα και Μάνο Στεφανή",
+      "url": "https://www.star.gr/tv/psychagogia/traction/traction-epeisodio-18",
+      "publishedAt": null
+    },
+    {
+      "title": "TRACTION - επεισόδιο 17 TRACTION - επεισόδιο 17 Με τους Κώστα και Μάνο Στεφανή",
+      "url": "https://www.star.gr/tv/psychagogia/traction/traction-epeisodio-17",
+      "publishedAt": null
+    },
+    {
+      "title": "Traction - Επεισόδιο 16 Traction - Επεισόδιο 16 Με τους Κώστα και Μάνο Στεφανή",
+      "url": "https://www.star.gr/tv/psychagogia/traction/traction-epeisodio-16",
+      "publishedAt": null
+    },
+    {
+      "title": "TRACTION - Season 1 Episode 15 TRACTION - Season 1 Episode 15 Mε τους Κώστα και Μάνο Στεφανή",
+      "url": "https://www.star.gr/tv/psychagogia/traction/traction-season-1-episode-15",
+      "publishedAt": null
+    },
+    {
+      "title": "TRACTION - επεισόδιο 14 TRACTION - επεισόδιο 14 Με τους Κώστα και Μάνο Στεφανή",
+      "url": "https://www.star.gr/tv/psychagogia/traction/traction-epeisodio-14",
+      "publishedAt": null
     },
     {
       "title": "TRACTION - επεισόδιο 13 TRACTION - επεισόδιο 13 Με τους Κώστα και Μάνο Στεφανή",

@@ -1,9 +1,14 @@
 {
   "sourceUrl": "https://www.star.gr/tv/seires/iq-160",
   "episodeListUrl": "https://www.star.gr/tv/seires/iq-160",
-  "checkedAt": "2026-12-25T11:17:39+00:00",
+  "checkedAt": "2026-12-26T10:46:56+00:00",
   "coverageNote": "30 καταχωρίσεις που επέστρεψε η επίσημη λίστα",
   "episodes": [
+    {
+      "title": "iq 160 4os kuklos erhetai",
+      "url": "https://www.star.gr/tv/seires/iq-160/iq-160-4os-kuklos-erhetai",
+      "publishedAt": null
+    },
     {
       "title": "Δες το video",
       "url": "https://www.star.gr/tv/seires/iq-160/iq-160-epeisodio-9-4os-kuklos",
@@ -82,11 +87,6 @@
     {
       "title": "IQ 160: Το τελεσίγραφο της Σοφίας στην Πηνελόπη – Συνεδρίες ή απόλυση! IQ 160: Το τελεσίγραφο της Σοφίας στην Πηνελόπη – Συνεδρίες ή απόλυση! Κάθε Κυριακή στις 22:10, στο Star!",
       "url": "https://www.star.gr/tv/seires/iq-160/iq-160-to-telesigrafo-tis-sofias-stin-pinelopi-sunedries-i-apolusi",
-      "publishedAt": null
-    },
-    {
-      "title": "IQ 160 | 4ος Κύκλος - Έρχεται! IQ 160 | 4ος Κύκλος - Έρχεται! H αγαπημένη αστυ - κωμική σειρά, επιστρέφει με τον 4ο Κύκλο!",
-      "url": "https://www.star.gr/tv/seires/iq-160/iq-160-4os-kuklos-erhetai",
       "publishedAt": null
     },
     {

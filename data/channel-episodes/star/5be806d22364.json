@@ -1,9 +1,64 @@
 {
   "sourceUrl": "https://www.star.gr/tv/seires/ta-fadasmata",
   "episodeListUrl": "https://www.star.gr/tv/seires/ta-fadasmata",
-  "checkedAt": "2026-12-25T11:17:39+00:00",
+  "checkedAt": "2026-12-26T10:46:56+00:00",
   "coverageNote": "16 καταχωρίσεις που επέστρεψε η επίσημη λίστα",
   "episodes": [
+    {
+      "title": "i kuria epi ton timon natalia tsaliki",
+      "url": "https://www.star.gr/tv/seires/ta-fadasmata/i-kuria-epi-ton-timon-natalia-tsaliki",
+      "publishedAt": null
+    },
+    {
+      "title": "i agonistria epi tis tourkokratias agoritsa oikonomou",
+      "url": "https://www.star.gr/tv/seires/ta-fadasmata/i-agonistria-epi-tis-tourkokratias-agoritsa-oikonomou",
+      "publishedAt": null
+    },
+    {
+      "title": "i parthena athinaia euaggelia karakatsani",
+      "url": "https://www.star.gr/tv/seires/ta-fadasmata/i-parthena-athinaia-euaggelia-karakatsani",
+      "publishedAt": null
+    },
+    {
+      "title": "o neadertal thodoris skuftoulis",
+      "url": "https://www.star.gr/tv/seires/ta-fadasmata/o-neadertal-thodoris-skuftoulis",
+      "publishedAt": null
+    },
+    {
+      "title": "o tagmatarhis haris fleouras",
+      "url": "https://www.star.gr/tv/seires/ta-fadasmata/o-tagmatarhis-haris-fleouras",
+      "publishedAt": null
+    },
+    {
+      "title": "o poiitis alkis bakogiannis",
+      "url": "https://www.star.gr/tv/seires/ta-fadasmata/o-poiitis-alkis-bakogiannis",
+      "publishedAt": null
+    },
+    {
+      "title": "o vouleutis aris troupakis",
+      "url": "https://www.star.gr/tv/seires/ta-fadasmata/o-vouleutis-aris-troupakis",
+      "publishedAt": null
+    },
+    {
+      "title": "o upenomotarhis proskopon nikos gialelis",
+      "url": "https://www.star.gr/tv/seires/ta-fadasmata/o-upenomotarhis-proskopon-nikos-gialelis",
+      "publishedAt": null
+    },
+    {
+      "title": "o akefalos stelios iakovidis romanos katsaris",
+      "url": "https://www.star.gr/tv/seires/ta-fadasmata/o-akefalos-stelios-iakovidis-romanos-katsaris",
+      "publishedAt": null
+    },
+    {
+      "title": "ta fadasmata epeisodio 10 2os kuklos",
+      "url": "https://www.star.gr/tv/seires/ta-fadasmata/ta-fadasmata-epeisodio-10-2os-kuklos",
+      "publishedAt": null
+    },
+    {
+      "title": "ta fadasmata epeisodio 9 2os kuklos",
+      "url": "https://www.star.gr/tv/seires/ta-fadasmata/ta-fadasmata-epeisodio-9-2os-kuklos",
+      "publishedAt": null
+    },
     {
       "title": "ta fadasmata o tagmatarhis apokaluptei to mustiko pou kratouse gia hronia",
       "url": "https://www.star.gr/tv/seires/ta-fadasmata/ta-fadasmata-o-tagmatarhis-apokaluptei-to-mustiko-pou-kratouse-gia-hronia",
@@ -27,61 +82,6 @@
     {
       "title": "ta fadasmata haris o ergatikos",
       "url": "https://www.star.gr/tv/seires/ta-fadasmata/ta-fadasmata-haris-o-ergatikos",
-      "publishedAt": null
-    },
-    {
-      "title": "Δες το video",
-      "url": "https://www.star.gr/tv/seires/ta-fadasmata/ta-fadasmata-epeisodio-10-2os-kuklos",
-      "publishedAt": null
-    },
-    {
-      "title": "Τα Φαντάσματα - Επεισόδιο 9 | 2ος Κύκλος Τα Φαντάσματα - Επεισόδιο 9 | 2ος Κύκλος Επεισόδιο 9 - 2ου Κύκλου. Πρώτη μετάδοση: Κυριακή 29/11",
-      "url": "https://www.star.gr/tv/seires/ta-fadasmata/ta-fadasmata-epeisodio-9-2os-kuklos",
-      "publishedAt": null
-    },
-    {
-      "title": "Η Κυρία επί των Τιμών (Ναταλία Τσαλίκη) Η Κυρία επί των Τιμών (Ναταλία Τσαλίκη) Γνωρίστε τα Φαντάσματα!",
-      "url": "https://www.star.gr/tv/seires/ta-fadasmata/i-kuria-epi-ton-timon-natalia-tsaliki",
-      "publishedAt": null
-    },
-    {
-      "title": "Η Αγωνίστρια επί της Τουρκοκρατίας (Αγορίτσα Οικονόμου) Η Αγωνίστρια επί της Τουρκοκρατίας (Αγορίτσα Οικονόμου) Γνωρίστε τα Φαντάσματα!",
-      "url": "https://www.star.gr/tv/seires/ta-fadasmata/i-agonistria-epi-tis-tourkokratias-agoritsa-oikonomou",
-      "publishedAt": null
-    },
-    {
-      "title": "Η Παρθένα Αθηναία (Ευαγγελία Καρακατσάνη) Η Παρθένα Αθηναία (Ευαγγελία Καρακατσάνη) Γνωρίστε τα Φαντάσματα!",
-      "url": "https://www.star.gr/tv/seires/ta-fadasmata/i-parthena-athinaia-euaggelia-karakatsani",
-      "publishedAt": null
-    },
-    {
-      "title": "Ο Νεάντερταλ (Θοδωρής Σκυφτούλης) Ο Νεάντερταλ (Θοδωρής Σκυφτούλης) Γνωρίστε τα Φαντάσματα!",
-      "url": "https://www.star.gr/tv/seires/ta-fadasmata/o-neadertal-thodoris-skuftoulis",
-      "publishedAt": null
-    },
-    {
-      "title": "Ο Ταγματάρχης (Χάρης Φλέουρας) Ο Ταγματάρχης (Χάρης Φλέουρας) Γνωρίστε τα Φαντάσματα!",
-      "url": "https://www.star.gr/tv/seires/ta-fadasmata/o-tagmatarhis-haris-fleouras",
-      "publishedAt": null
-    },
-    {
-      "title": "Ο Ποιητής (Άλκης Μπακογιάννης) Ο Ποιητής (Άλκης Μπακογιάννης) Γνωρίστε τα Φαντάσματα!",
-      "url": "https://www.star.gr/tv/seires/ta-fadasmata/o-poiitis-alkis-bakogiannis",
-      "publishedAt": null
-    },
-    {
-      "title": "Ο Βουλευτής (Άρης Τρουπάκης) Ο Βουλευτής (Άρης Τρουπάκης) Γνωρίστε τα Φαντάσματα!",
-      "url": "https://www.star.gr/tv/seires/ta-fadasmata/o-vouleutis-aris-troupakis",
-      "publishedAt": null
-    },
-    {
-      "title": "Ο Υπενωμοτάρχης Προσκόπων (Νίκος Γιαλελής) Ο Υπενωμοτάρχης Προσκόπων (Νίκος Γιαλελής) Γνωρίστε τα Φαντάσματα!",
-      "url": "https://www.star.gr/tv/seires/ta-fadasmata/o-upenomotarhis-proskopon-nikos-gialelis",
-      "publishedAt": null
-    },
-    {
-      "title": "Ο Ακέφαλος (Στέλιος Ιακωβίδης – Ρωμανός Κατσαρής) Ο Ακέφαλος (Στέλιος Ιακωβίδης – Ρωμανός Κατσαρής) Γνωρίστε τα Φαντάσματα!",
-      "url": "https://www.star.gr/tv/seires/ta-fadasmata/o-akefalos-stelios-iakovidis-romanos-katsaris",
       "publishedAt": null
     }
   ]
