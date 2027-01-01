@@ -1,9 +1,14 @@
 {
   "sourceUrl": "https://www.star.gr/tv/seires/ta-fadasmata",
   "episodeListUrl": "https://www.star.gr/tv/seires/ta-fadasmata",
-  "checkedAt": "2026-12-31T11:52:24+00:00",
+  "checkedAt": "2027-01-01T12:05:20+00:00",
   "coverageNote": "13 καταχωρίσεις που επέστρεψε η επίσημη λίστα",
   "episodes": [
+    {
+      "title": "ta fadasmata epeisodio 10 2os kuklos",
+      "url": "https://www.star.gr/tv/seires/ta-fadasmata/ta-fadasmata-epeisodio-10-2os-kuklos",
+      "publishedAt": null
+    },
     {
       "title": "ta fadasmata o tagmatarhis apokaluptei to mustiko pou kratouse gia hronia",
       "url": "https://www.star.gr/tv/seires/ta-fadasmata/ta-fadasmata-o-tagmatarhis-apokaluptei-to-mustiko-pou-kratouse-gia-hronia",
@@ -62,11 +67,6 @@
     {
       "title": "o akefalos stelios iakovidis romanos katsaris",
       "url": "https://www.star.gr/tv/seires/ta-fadasmata/o-akefalos-stelios-iakovidis-romanos-katsaris",
-      "publishedAt": null
-    },
-    {
-      "title": "ta fadasmata epeisodio 10 2os kuklos",
-      "url": "https://www.star.gr/tv/seires/ta-fadasmata/ta-fadasmata-epeisodio-10-2os-kuklos",
       "publishedAt": null
     }
   ]

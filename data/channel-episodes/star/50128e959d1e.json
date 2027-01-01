@@ -1,9 +1,14 @@
 {
   "sourceUrl": "https://www.star.gr/tv/enimerosi/mesimeriano-deltio-eidiseon",
   "episodeListUrl": "https://www.star.gr/tv/enimerosi/mesimeriano-deltio-eidiseon",
-  "checkedAt": "2026-12-31T11:52:24+00:00",
+  "checkedAt": "2027-01-01T12:05:20+00:00",
   "coverageNote": "177 καταχωρίσεις που επέστρεψε η επίσημη λίστα",
   "episodes": [
+    {
+      "title": "attiki i mahi me tis anazopuroseis ti leei o ekprosopos tupou purosvestikou somatos",
+      "url": "https://www.star.gr/tv/enimerosi/mesimeriano-deltio-eidiseon/attiki-i-mahi-me-tis-anazopuroseis-ti-leei-o-ekprosopos-tupou-purosvestikou-somatos",
+      "publishedAt": null
+    },
     {
       "title": "3092026 mesimeriano deltio eidiseon",
       "url": "https://www.star.gr/tv/enimerosi/mesimeriano-deltio-eidiseon/3092026-mesimeriano-deltio-eidiseon",
@@ -65,14 +70,76 @@
       "publishedAt": null
     },
     {
-      "title": "attiki i mahi me tis anazopuroseis ti leei o ekprosopos tupou purosvestikou somatos",
-      "url": "https://www.star.gr/tv/enimerosi/mesimeriano-deltio-eidiseon/attiki-i-mahi-me-tis-anazopuroseis-ti-leei-o-ekprosopos-tupou-purosvestikou-somatos",
+      "title": "31102026 mesimeriano deltio eidiseon",
+      "url": "https://www.star.gr/tv/enimerosi/mesimeriano-deltio-eidiseon/31102026-mesimeriano-deltio-eidiseon",
+      "publishedAt": null
+    },
+    {
+      "title": "30102026 mesimeriano deltio eidiseon",
+      "url": "https://www.star.gr/tv/enimerosi/mesimeriano-deltio-eidiseon/30102026-mesimeriano-deltio-eidiseon",
+      "publishedAt": null
+    },
+    {
+      "title": "29102026 mesimeriano deltio eidiseon",
+      "url": "https://www.star.gr/tv/enimerosi/mesimeriano-deltio-eidiseon/29102026-mesimeriano-deltio-eidiseon",
+      "publishedAt": null
+    },
+    {
+      "title": "28102026 mesimeriano deltio eidiseon",
+      "url": "https://www.star.gr/tv/enimerosi/mesimeriano-deltio-eidiseon/28102026-mesimeriano-deltio-eidiseon",
+      "publishedAt": null
+    },
+    {
+      "title": "27102026 mesimeriano deltio eidiseon",
+      "url": "https://www.star.gr/tv/enimerosi/mesimeriano-deltio-eidiseon/27102026-mesimeriano-deltio-eidiseon",
+      "publishedAt": null
+    },
+    {
+      "title": "26102026 mesimeriano deltio eidiseon",
+      "url": "https://www.star.gr/tv/enimerosi/mesimeriano-deltio-eidiseon/26102026-mesimeriano-deltio-eidiseon",
+      "publishedAt": null
+    },
+    {
+      "title": "25102026 mesimeriano deltio eidiseon",
+      "url": "https://www.star.gr/tv/enimerosi/mesimeriano-deltio-eidiseon/25102026-mesimeriano-deltio-eidiseon",
+      "publishedAt": null
+    },
+    {
+      "title": "24102026 mesimeriano deltio eidiseon",
+      "url": "https://www.star.gr/tv/enimerosi/mesimeriano-deltio-eidiseon/24102026-mesimeriano-deltio-eidiseon",
+      "publishedAt": null
+    },
+    {
+      "title": "23102026 mesimeriano deltio eidiseon",
+      "url": "https://www.star.gr/tv/enimerosi/mesimeriano-deltio-eidiseon/23102026-mesimeriano-deltio-eidiseon",
+      "publishedAt": null
+    },
+    {
+      "title": "22102026 mesimeriano deltio eidiseon",
+      "url": "https://www.star.gr/tv/enimerosi/mesimeriano-deltio-eidiseon/22102026-mesimeriano-deltio-eidiseon",
+      "publishedAt": null
+    },
+    {
+      "title": "21102026 mesimeriano deltio eidiseon",
+      "url": "https://www.star.gr/tv/enimerosi/mesimeriano-deltio-eidiseon/21102026-mesimeriano-deltio-eidiseon",
+      "publishedAt": null
+    },
+    {
+      "title": "20102026 mesimeriano deltio eidiseon",
+      "url": "https://www.star.gr/tv/enimerosi/mesimeriano-deltio-eidiseon/20102026-mesimeriano-deltio-eidiseon",
       "publishedAt": null
     },
     {
       "title": "Δες το video",
       "url": "https://www.star.gr/tv/enimerosi/mesimeriano-deltio-eidiseon/vt/2686",
       "publishedAt": null
+    },
+    {
+      "title": "31.12.2026 - Μεσημεριανό Δελτίο Ειδήσεων 31.12.2026 - Μεσημεριανό Δελτίο Ειδήσεων Με την Άννα Σταματιάδου",
+      "url": "https://www.star.gr/tv/enimerosi/mesimeriano-deltio-eidiseon/31122026-mesimeriano-deltio-eidiseon",
+      "publishedAt": null,
+      "dateLabel": "Ημερομηνία στο επίσημο listing",
+      "dateText": "31/12/2026"
     },
     {
       "title": "30.12.2026 - Μεσημεριανό Δελτίο Ειδήσεων 30.12.2026 - Μεσημεριανό Δελτίο Ειδήσεων Με τη Ράνια Τραγόμαλλου",
@@ -241,13 +308,6 @@
       "publishedAt": null,
       "dateLabel": "Ημερομηνία στο επίσημο listing",
       "dateText": "5/12/2026"
-    },
-    {
-      "title": "4.12.2026 - Μεσημεριανό Δελτίο Ειδήσεων 4.12.2026 - Μεσημεριανό Δελτίο Ειδήσεων Με την Κατερίνα Τσαμούρη",
-      "url": "https://www.star.gr/tv/enimerosi/mesimeriano-deltio-eidiseon/4122026-mesimeriano-deltio-eidiseon",
-      "publishedAt": null,
-      "dateLabel": "Ημερομηνία στο επίσημο listing",
-      "dateText": "4/12/2026"
     },
     {
       "title": "30.11.2026 - Μεσημεριανό Δελτίο Ειδήσεων 30.11.2026 - Μεσημεριανό Δελτίο Ειδήσεων Με τον Γιώργο Ευγενίδη",
@@ -423,90 +483,6 @@
       "publishedAt": null,
       "dateLabel": "Ημερομηνία στο επίσημο listing",
       "dateText": "6/11/2026"
-    },
-    {
-      "title": "31.10.2026 - Μεσημεριανό Δελτίο Ειδήσεων 31.10.2026 - Μεσημεριανό Δελτίο Ειδήσεων Με τη Ράνια Τραγόμαλλου",
-      "url": "https://www.star.gr/tv/enimerosi/mesimeriano-deltio-eidiseon/31102026-mesimeriano-deltio-eidiseon",
-      "publishedAt": null,
-      "dateLabel": "Ημερομηνία στο επίσημο listing",
-      "dateText": "31/10/2026"
-    },
-    {
-      "title": "30.10.2026 - Μεσημεριανό Δελτίο Ειδήσεων 30.10.2026 - Μεσημεριανό Δελτίο Ειδήσεων Με τον Γιώργο Ευγενίδη",
-      "url": "https://www.star.gr/tv/enimerosi/mesimeriano-deltio-eidiseon/30102026-mesimeriano-deltio-eidiseon",
-      "publishedAt": null,
-      "dateLabel": "Ημερομηνία στο επίσημο listing",
-      "dateText": "30/10/2026"
-    },
-    {
-      "title": "29.10.2026 - Μεσημεριανό Δελτίο Ειδήσεων 29.10.2026 - Μεσημεριανό Δελτίο Ειδήσεων Με την Κατερίνα Τσαμούρη",
-      "url": "https://www.star.gr/tv/enimerosi/mesimeriano-deltio-eidiseon/29102026-mesimeriano-deltio-eidiseon",
-      "publishedAt": null,
-      "dateLabel": "Ημερομηνία στο επίσημο listing",
-      "dateText": "29/10/2026"
-    },
-    {
-      "title": "28.10.2026 - Μεσημεριανό Δελτίο Ειδήσεων 28.10.2026 - Μεσημεριανό Δελτίο Ειδήσεων Με την Βαλεντίνα Καραγεωργίου",
-      "url": "https://www.star.gr/tv/enimerosi/mesimeriano-deltio-eidiseon/28102026-mesimeriano-deltio-eidiseon",
-      "publishedAt": null,
-      "dateLabel": "Ημερομηνία στο επίσημο listing",
-      "dateText": "28/10/2026"
-    },
-    {
-      "title": "27.10.2026 - Μεσημεριανό Δελτίο Ειδήσεων 27.10.2026 - Μεσημεριανό Δελτίο Ειδήσεων Με τον Γιώργο Ευγενίδη",
-      "url": "https://www.star.gr/tv/enimerosi/mesimeriano-deltio-eidiseon/27102026-mesimeriano-deltio-eidiseon",
-      "publishedAt": null,
-      "dateLabel": "Ημερομηνία στο επίσημο listing",
-      "dateText": "27/10/2026"
-    },
-    {
-      "title": "26.10.2026 - Μεσημεριανό Δελτίο Ειδήσεων 26.10.2026 - Μεσημεριανό Δελτίο Ειδήσεων Με τον Γιώργο Ευγενίδη",
-      "url": "https://www.star.gr/tv/enimerosi/mesimeriano-deltio-eidiseon/26102026-mesimeriano-deltio-eidiseon",
-      "publishedAt": null,
-      "dateLabel": "Ημερομηνία στο επίσημο listing",
-      "dateText": "26/10/2026"
-    },
-    {
-      "title": "25.10.2026 - Μεσημεριανό Δελτίο Ειδήσεων 25.10.2026 - Μεσημεριανό Δελτίο Ειδήσεων Με την Κατερίνα Τσαμούρη",
-      "url": "https://www.star.gr/tv/enimerosi/mesimeriano-deltio-eidiseon/25102026-mesimeriano-deltio-eidiseon",
-      "publishedAt": null,
-      "dateLabel": "Ημερομηνία στο επίσημο listing",
-      "dateText": "25/10/2026"
-    },
-    {
-      "title": "24.10.2026 - Μεσημεριανό Δελτίο Ειδήσεων 24.10.2026 - Μεσημεριανό Δελτίο Ειδήσεων Με την Κατερίνα Τσαμούρη",
-      "url": "https://www.star.gr/tv/enimerosi/mesimeriano-deltio-eidiseon/24102026-mesimeriano-deltio-eidiseon",
-      "publishedAt": null,
-      "dateLabel": "Ημερομηνία στο επίσημο listing",
-      "dateText": "24/10/2026"
-    },
-    {
-      "title": "23.10.2026 - Μεσημεριανό Δελτίο Ειδήσεων 23.10.2026 - Μεσημεριανό Δελτίο Ειδήσεων Με την Κατερίνα Τσαμούρη",
-      "url": "https://www.star.gr/tv/enimerosi/mesimeriano-deltio-eidiseon/23102026-mesimeriano-deltio-eidiseon",
-      "publishedAt": null,
-      "dateLabel": "Ημερομηνία στο επίσημο listing",
-      "dateText": "23/10/2026"
-    },
-    {
-      "title": "22.10.2026 - Μεσημεριανό Δελτίο Ειδήσεων 22.10.2026 - Μεσημεριανό Δελτίο Ειδήσεων Με τον Γιώργο Ευγενίδη",
-      "url": "https://www.star.gr/tv/enimerosi/mesimeriano-deltio-eidiseon/22102026-mesimeriano-deltio-eidiseon",
-      "publishedAt": null,
-      "dateLabel": "Ημερομηνία στο επίσημο listing",
-      "dateText": "22/10/2026"
-    },
-    {
-      "title": "21.10.2026 - Μεσημεριανό Δελτίο Ειδήσεων 21.10.2026 - Μεσημεριανό Δελτίο Ειδήσεων Με τον Γιώργο Ευγενίδη",
-      "url": "https://www.star.gr/tv/enimerosi/mesimeriano-deltio-eidiseon/21102026-mesimeriano-deltio-eidiseon",
-      "publishedAt": null,
-      "dateLabel": "Ημερομηνία στο επίσημο listing",
-      "dateText": "21/10/2026"
-    },
-    {
-      "title": "20.10.2026 - Μεσημεριανό Δελτίο Ειδήσεων 20.10.2026 - Μεσημεριανό Δελτίο Ειδήσεων Με τον Γιώργο Ευγενίδη",
-      "url": "https://www.star.gr/tv/enimerosi/mesimeriano-deltio-eidiseon/20102026-mesimeriano-deltio-eidiseon",
-      "publishedAt": null,
-      "dateLabel": "Ημερομηνία στο επίσημο listing",
-      "dateText": "20/10/2026"
     },
     {
       "title": "19.10.2026 - Μεσημεριανό Δελτίο Ειδήσεων 19.10.2026 - Μεσημεριανό Δελτίο Ειδήσεων Με την Κατερίνα Τσαμούρη",
